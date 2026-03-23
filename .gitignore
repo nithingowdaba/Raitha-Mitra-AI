@@ -15,3 +15,13 @@ data/chroma_db/
 # OS
 .DS_Store
 Thumbs.db
+
+# Cache
+__pycache__/
+*.pyc
+
+# Vector DB
+data/chroma_db/
+
+# Python cache (all folders)
+**/__pycache__/

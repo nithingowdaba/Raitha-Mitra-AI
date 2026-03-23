@@ -1,0 +1,132 @@
+SCHEME NAME: PMFBY (Pradhan Mantri Fasal Bima Yojana)
+TYPE: Crop Insurance
+GOVERNMENT: Central Government
+MINISTRY: Ministry of Agriculture and Farmers Welfare
+WEBSITE: https://pmfby.gov.in
+HELPLINE: 1800-200-7710 (Toll Free)
+
+---
+
+OVERVIEW:
+PMFBY is the national crop insurance scheme that protects farmers from financial losses due to crop failure caused by natural calamities, pests, and diseases. The farmer pays a very small premium and the rest is subsidised by the central and state governments equally. If the crop fails, the farmer receives full compensation based on the insured amount.
+
+---
+
+BENEFIT:
+- Full compensation for crop loss due to: drought, flood, cyclone, unseasonal rain, hailstorm, landslide, pest attack, disease outbreak
+- Coverage also for post-harvest losses (up to 14 days after harvest, for crops left in field to dry)
+- Coverage for prevented sowing/planting due to rainfall shortage
+- Claim amount is based on the insured sum for that crop in that district
+
+PREMIUM RATES (farmer pays only):
+- Kharif crops (summer crops like paddy, cotton, maize, groundnut): 2% of sum insured
+- Rabi crops (winter crops like wheat, gram, mustard, sunflower): 1.5% of sum insured
+- Annual commercial and horticulture crops: 5% of sum insured
+- Remaining premium is paid equally by central and state governments
+
+EXAMPLE:
+If sum insured for paddy in your district is Rs. 40,000 per hectare and you have 1 hectare:
+- You pay: 2% of Rs. 40,000 = Rs. 800 only
+- Government pays: remaining Rs. 4,000+ as subsidy
+- If crop fails 100%, you receive: Rs. 40,000
+
+---
+
+ELIGIBILITY:
+Who can apply:
+- All farmers growing notified crops in notified areas are eligible
+- Loanee farmers (those who have taken KCC or crop loan from bank) — insurance is compulsory for them and premium is deducted automatically
+- Non-loanee farmers can apply voluntarily
+- Tenant farmers and sharecroppers are also eligible — they must have an agreement or letter from the landowner
+
+Who CANNOT apply:
+- Farmers growing crops not notified under PMFBY in their district
+- Farmers who have already claimed for the same season from another insurance scheme for the same crop
+
+---
+
+CROPS COVERED (commonly notified crops):
+Kharif: Paddy (Rice), Jowar, Bajra, Maize, Groundnut, Soybean, Cotton, Tur (Arhar), Moong, Urad, Sesame
+Rabi: Wheat, Gram (Chickpea), Mustard, Linseed, Sunflower, Barley
+Horticulture: Banana, Onion, Potato, Tomato, Chilli, Grapes, Mango, Papaya (varies by state and season)
+
+Note: Check with your district agriculture office for the exact list of notified crops in your area.
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. Bank passbook or cancelled cheque (for receiving claim amount)
+3. Land ownership document / Khatian / 7/12 extract / ROR
+4. Sowing certificate / self-declaration of sowing (showing crop name and area sown)
+5. For tenant farmers: tenancy agreement or letter from landowner
+6. Mobile number (for SMS alerts about claim status)
+
+---
+
+HOW TO APPLY:
+
+Deadline: Must apply before the cut-off date for that crop season (usually 2 weeks before sowing ends)
+- Kharif cut-off: usually July 31
+- Rabi cut-off: usually December 31
+Check exact dates with your district agriculture office every season.
+
+Option 1 — Through Bank (for loanee farmers):
+If you have a crop loan (KCC), your bank automatically deducts premium and enrolls you. Confirm with your bank that they have enrolled you and for which crop.
+
+Option 2 — Online Self-Registration:
+Step 1: Go to https://pmfby.gov.in
+Step 2: Click "Farmer Corner" → "Apply for Crop Insurance yourself"
+Step 3: Register with mobile number and Aadhaar
+Step 4: Fill crop details: crop name, area, land survey number
+Step 5: Pay premium online
+Step 6: Download and save your policy number and acknowledgement
+
+Option 3 — Through CSC (Jan Seva Kendra):
+Step 1: Visit nearest CSC centre with all documents
+Step 2: CSC operator fills the form and collects premium payment
+Step 3: You receive a policy document
+
+Option 4 — Through Bank Branch:
+Step 1: Visit your nearest cooperative or commercial bank
+Step 2: Submit crop insurance application form with documents
+Step 3: Pay premium amount
+Step 4: Collect policy certificate
+
+---
+
+HOW TO FILE A CLAIM:
+Step 1: Report crop loss within 72 hours of damage
+Step 2: Call the insurance company helpline or go to your bank
+Step 3: Call the National Crop Insurance Portal helpline: 1800-200-7710
+Step 4: Also inform local agriculture office and gram panchayat
+Step 5: Take photos of damaged crop on your mobile with date
+
+For large-scale losses (flood, drought):
+- Government does a joint survey (crop cutting experiment) and declares loss percentage
+- Claim is automatically processed based on area-level survey — no individual claim filing needed
+
+For localised losses (hailstorm, landslide, pest attack):
+- Individual application required within 72 hours
+- Insurance company sends surveyor to assess damage
+
+---
+
+CLAIM PAYMENT:
+- Claims are paid directly to farmer's bank account within 2 months of survey completion
+- You can track claim status at https://pmfby.gov.in using your policy number
+
+---
+
+IMPORTANT NOTES:
+- Do not miss the cut-off date — late applications are not accepted
+- For loanee farmers: confirm with your bank each season that the correct crop is registered
+- Keep photos and records of your sown crop — useful if you need to prove crop failure
+- Tenant farmers must get a signed letter from the landowner before applying
+
+---
+
+RELATED SCHEMES:
+- PM-KISAN for direct income support of Rs. 6000 per year
+- PMKSY for irrigation infrastructure and water conservation
+- Soil Health Card for soil testing guidance

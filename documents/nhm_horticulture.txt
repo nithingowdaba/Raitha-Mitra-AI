@@ -1,0 +1,138 @@
+SCHEME NAME: NHM (National Horticulture Mission) / Mission for Integrated Development of Horticulture (MIDH)
+TYPE: Horticulture Development Subsidy
+GOVERNMENT: Central Government + State Government (60:40 funding)
+MINISTRY: Ministry of Agriculture and Farmers Welfare
+WEBSITE: https://nhm.nic.in
+HELPLINE: District Horticulture Officer / State Horticulture Department
+
+---
+
+OVERVIEW:
+NHM (now part of MIDH — Mission for Integrated Development of Horticulture) provides subsidies to farmers growing fruits, vegetables, flowers, spices, and plantation crops. It covers establishment of orchards, purchase of planting material, protected cultivation (poly houses/net houses), post-harvest infrastructure, and market linkage. It is ideal for farmers transitioning to or expanding horticulture crops.
+
+---
+
+BENEFIT:
+
+ORCHARD ESTABLISHMENT (Fruit crops):
+- Mango, sapota, guava, amla, lime, lemon, cashew, coconut, areca nut, banana, papaya, grapes, pomegranate, strawberry, apple, etc.
+- Subsidy: 50% of cost for general farmers, 75% for SC/ST
+- Cost norms set by state horticulture department for each crop
+- Subsidy given in 3 instalments over 3 years (50% in Year 1, 25% in Year 2, 25% in Year 3) tied to survival of plants
+- Example: Mango orchard per hectare: cost Rs. 30,000 → Subsidy Rs. 15,000 for general farmer
+
+VEGETABLE CULTIVATION:
+- Tomato, onion, potato, brinjal, cabbage, cauliflower, beans, okra, cucumber, peas, etc.
+- Subsidy on quality seeds, transplants, mulching material
+- 50% of cost norms as subsidy
+
+FLOWERS:
+- Marigold, rose, gerbera, chrysanthemum, tuberose, jasmine, etc.
+- 50% subsidy on planting material and cultivation costs
+
+PROTECTED CULTIVATION (Poly House / Net House / Shade Net):
+- Poly house: Rs. 600 to Rs. 1000 per square meter
+- Subsidy: 50% of cost — significant subsidy for high-value crop growing
+- Net house and shade net: similar subsidy
+- Ideal for: Off-season vegetables, flowers, exotic crops
+
+TISSUE CULTURE PLANTS:
+- Banana, strawberry, potato seed (tissue culture varieties)
+- 50% subsidy on certified tissue culture planting material from recognised labs
+
+BEEKEEPING:
+- Purchase of bee boxes and bee colonies
+- Subsidy: 50% of cost up to Rs. 500 per colony (for up to 50 colonies)
+- Helps pollination and gives additional honey income
+
+POST-HARVEST INFRASTRUCTURE:
+- Pack houses (sorting and grading sheds): 50% subsidy up to Rs. 2 lakh
+- Refrigerated vans: 25% subsidy
+- Primary processing unit: 50% subsidy
+
+---
+
+ELIGIBILITY:
+- All farmers growing or planning to grow horticulture crops
+- Minimum land area: 0.25 acres (some components require larger area)
+- Both landowners and tenant farmers (with lease agreement of minimum 7 years)
+- SC/ST farmers get higher subsidy
+- Women farmers get priority
+- Farmer should not have received subsidy for same component in last 5 years
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. Land ownership document (Khatian / 7/12 / ROR / Patta)
+3. Bank passbook (for subsidy credit)
+4. Two passport size photographs
+5. Caste certificate (for SC/ST)
+6. Crop plan or planting proposal (what crop, on how many acres, which variety)
+7. For poly house: site plan and quotation from empanelled fabricator
+8. Tenant agreement (for tenant farmers — minimum 7 years remaining)
+
+---
+
+HOW TO APPLY:
+
+Step 1: Contact District Horticulture Officer (DHO)
+Visit the District Horticulture Office in your district. In Karnataka, horticulture offices are under Department of Horticulture, Government of Karnataka. In other states, contact the State Horticulture Department.
+
+Step 2: Apply on State Horticulture Portal
+Many states now have online portals. In Karnataka: apply on horticulture.kar.nic.in or Horticulture Department website.
+
+Step 3: Fill Application Form
+Mention: crop name, area to be planted, type of subsidy required (orchard / poly house / vegetable), land details.
+
+Step 4: Field Inspection
+Horticulture officer visits your land to verify suitability of soil, water availability, existing crops, and land ownership.
+
+Step 5: Approval
+Sanctioned based on state annual plan allocation. Farmer notified of approval.
+
+Step 6: Implement the Component
+Plant the orchard / build the poly house / purchase seeds from approved source.
+
+Step 7: Second Inspection
+Officer inspects after planting/installation to verify implementation before releasing subsidy.
+
+Step 8: Subsidy Credit
+Subsidy credited to farmer's bank account in instalments (varies by component).
+
+---
+
+PLANTING MATERIAL SUBSIDY:
+Farmers can also get subsidised planting material (saplings, seeds) directly from:
+- Government nurseries (run by horticulture department)
+- Certified private nurseries empanelled under NHM
+
+In Karnataka:
+- Farmers can get mango, sapota, coconut, banana, and vegetable planting material from government nurseries at 50% to 75% subsidised price
+- Contact local Raitha Samparka Kendra or Horticulture Officer
+
+---
+
+IMPORTANT NOTES:
+- Budget is limited — apply early (April to June for the coming kharif/year)
+- Annual targets are fixed for each crop and component
+- Poly house subsidies are in high demand — apply well in advance
+- Subsidy for orchards is spread over 3 years — farmer must maintain minimum plant survival (90% in Year 1, 75% in Year 2) to receive subsequent instalments
+- Photographs and geo-tagging of field may be required for verification
+
+---
+
+CROPS COVERED IN KARNATAKA SPECIFICALLY:
+Fruits: Mango, Banana, Grapes, Pomegranate, Sapota, Guava, Papaya, Lime, Amla, Custard Apple, Strawberry
+Vegetables: Tomato, Onion, Potato, Brinjal, Capsicum, Beans, Cabbage, Cauliflower
+Flowers: Marigold, Jasmine, Rose, Gerbera, Chrysanthemum
+Plantation: Coconut, Areca nut, Coffee, Cardamom
+Spices: Turmeric, Ginger, Chilli, Pepper
+
+---
+
+RELATED SCHEMES:
+- PMKSY for drip irrigation subsidy (essential companion to NHM for horticulture)
+- PM-KUSUM for solar pump to irrigate horticulture crops
+- PMFBY for crop insurance on notified horticulture crops
+- AIF (Agriculture Infrastructure Fund) for cold storage and pack houses at low interest loans

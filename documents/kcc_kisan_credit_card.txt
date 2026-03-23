@@ -1,0 +1,135 @@
+SCHEME NAME: KCC (Kisan Credit Card)
+TYPE: Agricultural Loan / Credit Facility
+GOVERNMENT: Central Government (implemented through banks)
+MINISTRY: Ministry of Agriculture and Farmers Welfare / RBI / NABARD
+WEBSITE: https://www.nabard.org/content1.aspx?id=572
+HELPLINE: Contact your nearest bank branch
+
+---
+
+OVERVIEW:
+Kisan Credit Card (KCC) is a special credit card and loan facility for farmers. It provides short-term credit for crop cultivation, maintenance of farm assets, post-harvest expenses, and allied activities like animal husbandry and fisheries. The interest rate is subsidised by the government — farmers pay only 4% interest per year (after government subsidy). KCC is available through commercial banks, cooperative banks, and regional rural banks across India.
+
+---
+
+BENEFIT:
+- Revolving credit limit — borrow and repay as needed throughout the crop season
+- Interest rate: 7% per year officially, but government gives 3% interest subvention, so farmer effectively pays only 4% per year
+- Additional 3% interest subvention for prompt repayment — making it effectively 4% for timely payers
+- Credit limit based on cropping pattern, area, and scale of finance
+- Limit reviewed every 3 years and revised based on farmer's track record
+
+CREDIT LIMIT CALCULATION:
+- Short-term loan for crop cultivation (based on area × scale of finance per acre for your crop)
+- Add: 10% for post-harvest / household consumption expenses
+- Add: 20% for maintenance of farm assets and allied activities
+- Typical limits range from Rs. 50,000 to Rs. 3 lakh for small and marginal farmers
+- Larger farms: limit can go up to Rs. 50 lakh or more
+
+WHAT KCC LOAN CAN BE USED FOR:
+- Buying seeds, fertilizers, pesticides, and other inputs
+- Labour charges for crop operations
+- Land preparation and irrigation expenses
+- Post-harvest expenses — storage, transport, marketing
+- Family consumption needs during crop season
+- Purchasing farm equipment and tools (small items)
+- Allied activities: dairy, poultry, fisheries (separate limit)
+
+---
+
+ELIGIBILITY:
+Who can apply:
+- Individual farmers — owner cultivators
+- Tenant farmers, sharecroppers, and oral lessees
+- Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers
+- Farmers engaged in allied activities (animal husbandry, fisheries)
+
+There is NO minimum land requirement for KCC. Even farmers with very small land holdings (less than 1 acre) can apply.
+
+Who may face difficulty:
+- Farmers with existing loan defaults at any bank
+- Farmers without land documents (but tenant farmers can still apply with a landlord certificate)
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. PAN Card (required for loans above Rs. 50,000 at many banks)
+3. Land ownership document — Khatian / 7/12 extract / ROR / Patta
+4. For tenant farmers: tenancy agreement or landlord no-objection letter
+5. Two passport size photographs
+6. Bank account details (can open new account at time of application)
+7. Caste certificate (for SC/ST farmers — for priority processing)
+8. Income certificate or self-declaration (some banks ask)
+9. Crop details: crop name, area to be cultivated, expected yield
+
+---
+
+HOW TO APPLY:
+
+Step 1: Choose a bank
+Visit your nearest: Cooperative Bank (District Central Cooperative Bank), Regional Rural Bank, State Bank of India, or any nationalised bank (Bank of Baroda, Canara Bank, etc.)
+
+Step 2: Fill KCC Application Form
+Get the KCC application form from the bank. Fill in:
+- Personal details (name, age, address, Aadhaar, PAN)
+- Land details (survey number, area, ownership type)
+- Crop details (crop name, season, area to be cultivated)
+- Loan requirement amount
+
+Step 3: Submit Documents
+Submit the filled application with all required documents. Bank will verify documents.
+
+Step 4: Bank Inspection
+Bank officer may visit your field to verify land and assess crop cultivation plan.
+
+Step 5: Loan Sanction
+Bank sanctions the KCC credit limit within 2 to 4 weeks. You receive a KCC (debit card) linked to your loan account.
+
+Step 6: Use the Card
+Withdraw cash or purchase inputs directly using KCC at bank ATMs, empanelled dealers, and input shops.
+
+---
+
+REPAYMENT:
+- Short-term crop loans must be repaid within 12 months (one crop cycle)
+- Repay before taking the next season's withdrawal
+- Timely repayment gives additional 3% interest subvention (effectively reducing rate to 4%)
+- No prepayment penalty — repay as soon as you sell your crop
+
+---
+
+PM KISAN + KCC SPECIAL DRIVE:
+All PM-KISAN beneficiaries are being given priority for KCC issuance. If you receive PM-KISAN instalments, go to your bank and ask them to link your KCC application to your PM-KISAN registration for faster processing.
+
+---
+
+INTEREST RATE SUMMARY:
+- Normal rate: 7% per year
+- Government subvention: 3% (reduces to 4%)
+- Prompt repayment bonus: additional 3% subvention (reduces to 4% effectively, or no extra charge)
+- Compared to informal moneylender rates of 24% to 36% per year — KCC is far cheaper
+
+---
+
+LOAN FOR ANIMAL HUSBANDRY AND FISHERIES:
+KCC now covers:
+- Dairy farmers: for buying fodder, veterinary expenses, feed
+- Poultry farmers: for buying chicks, feed, medicines
+- Fishermen: for buying nets, fuel, maintenance of boats
+Eligibility same as above. Additional documents: proof of animals owned or fisheries activity.
+
+---
+
+IMPORTANT NOTES:
+- Apply at the bank where you have your savings account for faster processing
+- Do not take KCC from multiple banks for the same land — it is detected and leads to loan denial
+- Keep your KCC active by using it every season — inactive KCC accounts may be closed
+- Update your crop details every season with the bank
+
+---
+
+RELATED SCHEMES:
+- PM-KISAN for Rs. 6000 per year income support
+- PMFBY for crop insurance — premium can be paid through KCC
+- PMKSY for irrigation subsidy — KCC can fund irrigation expenses

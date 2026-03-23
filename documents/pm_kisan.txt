@@ -1,0 +1,108 @@
+SCHEME NAME: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)
+TYPE: Income Support / Direct Benefit Transfer
+GOVERNMENT: Central Government
+MINISTRY: Ministry of Agriculture and Farmers Welfare
+WEBSITE: https://pmkisan.gov.in
+HELPLINE: 155261 or 1800-115-526 (Toll Free)
+
+---
+
+OVERVIEW:
+PM-KISAN is a central government scheme that provides direct income support of Rs. 6000 per year to all landholding farmer families across India. The money is transferred directly to the farmer's bank account in three equal instalments of Rs. 2000 each, every four months. The scheme started in February 2019 and is ongoing.
+
+---
+
+BENEFIT:
+- Rs. 6000 per year paid in three instalments of Rs. 2000 each
+- Instalment 1: April to July
+- Instalment 2: August to November
+- Instalment 3: December to March
+- Money is transferred directly to the farmer's Aadhaar-linked bank account (Direct Benefit Transfer / DBT)
+- No interest, no repayment required — this is a grant, not a loan
+
+---
+
+ELIGIBILITY:
+Who can apply:
+- All landholding farmer families in India who own cultivable land
+- Both small and marginal farmers as well as larger farmers are eligible
+- Farmer must be a citizen of India
+- Land must be in the farmer's name or jointly held with family
+
+Who CANNOT apply (exclusions):
+- Institutional landholders (trusts, companies owning land)
+- Farmers who are or were constitutional post holders (President, Vice President, Ministers, MPs, MLAs)
+- Current or retired government employees drawing monthly pension above Rs. 10,000 (except Multi Tasking Staff / Class IV / Group D employees)
+- Professionals like doctors, engineers, lawyers, chartered accountants, architects registered with professional bodies
+- People who paid income tax in the previous financial year
+- Retired pensioners with monthly pension above Rs. 10,000
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card (mandatory — account must be Aadhaar-linked)
+2. Land ownership documents / Khatian / Patta / ROR (Record of Rights)
+3. Bank account passbook or cancelled cheque (account must be linked to Aadhaar)
+4. Mobile number linked to Aadhaar
+5. Caste certificate (if applicable, for verification purposes)
+
+---
+
+HOW TO APPLY:
+
+Option 1 — Self Registration Online:
+Step 1: Go to https://pmkisan.gov.in
+Step 2: Click on "Farmers Corner" on the homepage
+Step 3: Click "New Farmer Registration"
+Step 4: Select Rural or Urban Farmer
+Step 5: Enter your Aadhaar number and mobile number
+Step 6: Enter your state, district, sub-district, block, village
+Step 7: Fill in bank account details (account number, IFSC code)
+Step 8: Upload land record / Khatian document
+Step 9: Submit — you will receive an OTP on your mobile for verification
+Step 10: After verification, your application goes to the local agriculture office for approval
+
+Option 2 — Through Common Service Centre (CSC):
+Step 1: Visit your nearest CSC centre (Jan Seva Kendra)
+Step 2: Carry all documents listed above
+Step 3: CSC operator will register you on the PM-KISAN portal
+Step 4: You will get an application reference number
+
+Option 3 — Through Local Agriculture / Revenue Office:
+Step 1: Visit your gram panchayat or block agriculture office
+Step 2: Meet the Patwari or Lekhpal (revenue officer)
+Step 3: They will verify your land records and register you in the system
+
+---
+
+HOW TO CHECK STATUS:
+- Go to https://pmkisan.gov.in → Farmers Corner → Beneficiary Status
+- Enter Aadhaar number or bank account number or mobile number
+- You can see if your name is registered and when the next instalment will come
+
+---
+
+COMMON PROBLEMS AND SOLUTIONS:
+Problem: Instalment not received
+Solution: Check if your Aadhaar is linked to your bank account. Visit the bank with Aadhaar card to link it.
+
+Problem: Name not on beneficiary list
+Solution: Contact your local Patwari or visit the block agriculture office with land records
+
+Problem: Bank account rejected
+Solution: Ensure your bank account is active and linked to Aadhaar. Update IFSC code if bank has merged.
+
+---
+
+IMPORTANT NOTES:
+- Registration is free — do not pay anyone to register you
+- Farmers with joint land ownership should register with the primary landholder's name
+- If you change your bank account, update it immediately on the portal to avoid missing instalments
+- Annual verification of records may be required — respond to any notices from agriculture department
+
+---
+
+RELATED SCHEMES:
+- PMFBY (Pradhan Mantri Fasal Bima Yojana) for crop insurance
+- KCC (Kisan Credit Card) for short-term agricultural loans
+- Soil Health Card Scheme for soil testing and fertilizer guidance

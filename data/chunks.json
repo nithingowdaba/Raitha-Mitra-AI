@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "chunk_0000",
+    "text": "[SCHEME: AIF]\n[SECTION: SCHEME NAME: AIF (Agriculture Infrastructure Fund)]\nTYPE: Loan with Interest Subvention / Agricultural Infrastructure GOVERNMENT: Central Government MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://agriinfra.dac.gov.in HELPLINE: 1800-180-1551 OVERVIEW: Agriculture Infrastructure Fund is a financing facility that provides medium-to-long-term loans at very low interest for creating post-harvest management infrastructure and community farming assets. The government gives 3% interest subvention per year on loans up to Rs. 2 crore. The fund has a total corpus of Rs. 1 lakh crore and is available till 2032. BENEFIT: - Loan at reduced interest: Bank rate minus 3% government subvention - Maximum loan: Rs. 2 crore per project (multiple projects possible in some cases) - Moratorium period: 6 months before repayment starts - Repayment period: 7 years - Credit guarantee support through CGTMSE (Credit Guarantee Fund Trust for Micro and Small Enterprises) for loans up to Rs. 2 crore — meaning banks can give loan without needing collateral security for eligible projects - This is a LOAN, not a grant — but the interest saving is significant INTEREST SAVING EXAMPLE: Loan: Rs. 50 lakh at 9% bank rate Without AIF: interest = Rs. 4.5 lakh per year With AIF (3% subvention): effective interest = 6%, = Rs. 3 lakh per year Annual saving: Rs. 1.5 lakh per year over 7 years = Rs. 10.5 lakh total saving WHAT CAN BE FUNDED: POST-HARVEST MANAGEMENT: - Cold storage (small and medium scale) for fruits, vegetables, dairy, fish - Pack houses for sorting, grading, cleaning of produce - Ripening chambers (for banana, mango) - Controlled Atmosphere (CA) storage - Silos and grain storage warehouses - Primary processing units (cleaning, drying, grading) - Sorting and grading machines COMMUNITY FARMING ASSETS: - Organic inputs production units (vermicompost, bio-fertilizer units) - Custom Hiring Centres for farm equipment - Smart and precision agriculture infrastructure - Beekeeping infrastructure - Logistics infrastructure (reefer vehicles for cold chain) ELIGIBILITY: Who can apply: - Individual farmers (for on-farm or near-farm infrastructure) - Farmer Producer Organisations (FPOs) - Self Help Groups (SHGs) - Joint Liability Groups (JLGs) - Multipurpose cooperative societies, primary agricultural credit societies - Agri-entrepreneurs and startups - State governments and their agencies - Central or state PSUs Most suited for: - Farmers who grow and sell perishable crops (vegetables, fruits, milk) and need cold storage - Farmers who want to add value to their produce before selling - Groups of farmers who want to set up shared infrastructure - Entrepreneurs wanting to build agricultural infrastructure to serve farmers REQUIRED DOCUMENTS: 1. Aadhaar Card and PAN Card 2. Land ownership document (for on-site infrastructure) 3. Business plan or Detailed Project Report (DPR) — what you want to build, projected costs, projected revenue 4. Bank statements (last 6 months) 5. For FPOs: registration certificate, member list, audited accounts 6. Two passport size photographs 7. Constitution and bye-laws (for cooperatives and SHGs) 8. Quotation from civil contractor (for construction projects)",
+    "word_count": 478,
+    "metadata": {
+      "scheme": "AIF",
+      "full_name": "Agriculture Infrastructure Fund",
+      "section": "SCHEME NAME: AIF (Agriculture Infrastructure Fund)",
+      "type": "infrastructure_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "cold storage, warehouse, pack house, infrastructure loan, 3 percent interest, interest subvention",
+      "crops": "",
+      "infra": "cold storage, warehouse, pack house, processing unit",
+      "source_file": "aif_agri_infrastructure_fund.txt"
+    }
+  },
+  {
+    "id": "chunk_0001",
+    "text": "[SCHEME: AIF]\n[SECTION: Step 2: Prepare a Project Report]\nWrite a simple business plan describing: - What infrastructure you want to build (e.g., cold storage for 50 tonnes) - Why it is needed (crops grown in your area, existing gaps) - Estimated cost (get quotes from contractors or suppliers) - How you will repay the loan (projected income from using or renting the infrastructure)",
+    "word_count": 55,
+    "metadata": {
+      "scheme": "AIF",
+      "full_name": "Agriculture Infrastructure Fund",
+      "section": "Step 2: Prepare a Project Report",
+      "type": "infrastructure_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "cold storage, warehouse, pack house, infrastructure loan, 3 percent interest, interest subvention",
+      "crops": "",
+      "infra": "cold storage, warehouse, pack house, processing unit",
+      "source_file": "aif_agri_infrastructure_fund.txt"
+    }
+  },
+  {
+    "id": "chunk_0002",
+    "text": "[SCHEME: AIF]\n[SECTION: Step 7: Subsidy and Monitoring]\nGovernment pays the 3% interest directly to the bank on your behalf. Bank applies the reduced rate to your loan. PRACTICAL EXAMPLE — Individual Farmer Cold Room: A tomato farmer in Karnataka wants to build a small cold storage unit to store 10 tonnes of tomatoes so he does not have to sell at distressed prices. - Project cost: Rs. 10 lakh (including civil construction and cooling equipment) - AIF loan: Rs. 10 lakh at 9% bank rate = effective 6% (3% subvention) - Annual interest: Rs. 60,000 (instead of Rs. 90,000) - Repayment: 7 years with 6-month moratorium - Benefit: Farmer can store tomatoes for 2 to 3 weeks and sell when price improves IMPORTANT NOTES: - This is a loan — it must be repaid. Ensure your business plan shows how you will repay - Credit guarantee means bank may not ask for collateral for loans up to Rs. 2 crore — but bank still evaluates creditworthiness - Priority for FPOs and cooperatives — they often get faster processing - State agriculture departments and NABARD regional offices can help prepare your project report RELATED SCHEMES: - NHM for horticulture development subsidy - PMKSY for irrigation infrastructure - SMAM for farm equipment Custom Hiring Centres - PM-KISAN for basic income support during loan repayment period",
+    "word_count": 216,
+    "metadata": {
+      "scheme": "AIF",
+      "full_name": "Agriculture Infrastructure Fund",
+      "section": "Step 7: Subsidy and Monitoring",
+      "type": "infrastructure_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "cold storage, warehouse, pack house, infrastructure loan, 3 percent interest, interest subvention",
+      "crops": "",
+      "infra": "cold storage, warehouse, pack house, processing unit",
+      "source_file": "aif_agri_infrastructure_fund.txt"
+    }
+  },
+  {
+    "id": "chunk_0003",
+    "text": "[SCHEME: Bhoochetana]\n[SECTION: SCHEME NAME: Bhoochetana (ಭೂಚೇತನ)]\nTYPE: Free Soil Testing + Micronutrient Subsidy + Seed Distribution GOVERNMENT: Karnataka State Government DEPARTMENT: Department of Agriculture, Government of Karnataka APPLICABLE IN: All districts of Karnataka APPLY AT: District Soil Testing Laboratory OR Raitha Samparka Kendra (RSK) HELPLINE: 155333 OVERVIEW: Bhoochetana means \"soil revival.\" Karnataka's soils are widely deficient in zinc, boron, sulphur, and other micronutrients. Farmers apply NPK fertilizers (urea, DAP) but ignore micronutrients, and yields suffer. Bhoochetana fixes this by: testing every farmer's soil for free, giving a personalised Soil Health Card with exact fertilizer recommendations, and providing subsidised micronutrients. The result: 20% to 30% yield increase in targeted crops — at almost no extra cost to the farmer. BENEFIT: 1. FREE SOIL TESTING: Your soil is tested at no cost — 12 parameters including pH, Nitrogen, Phosphorus, Potassium, Sulphur, Zinc, Boron, Iron, Manganese, Copper 2. FREE SOIL HEALTH CARD: Card issued with crop-specific fertilizer recommendations (which fertilizer, how much, when to apply) 3. SUBSIDISED MICRONUTRIENT FERTILIZERS: Zinc sulphate, borax, ferrous sulphate at 50% subsidy 4. SUBSIDISED CERTIFIED SEEDS: Improved varieties of paddy, ragi, maize, pulses at 50% to 75% subsidy 5. TRAINING: Farmer training on how to use fertilizers based on soil test — not blindly TYPICAL MICRONUTRIENT PRICES AFTER SUBSIDY: - Zinc sulphate (1 kg): approximately Rs. 15 to Rs. 20 (market price Rs. 40 to Rs. 50) - Borax (1 kg): approximately Rs. 10 to Rs. 15 (market price Rs. 25 to Rs. 35) ELIGIBILITY: - ALL Karnataka farmers — no restrictions on land size, community, or income - This scheme is available to every single farmer, completely free for soil testing - Subsidised inputs: small and marginal farmers get priority but all categories covered - No application fee — completely free soil testing REQUIRED DOCUMENTS: For soil testing and Soil Health Card — very minimal: 1. Aadhaar Card 2. RTC / Pahani (to confirm you are the cultivator of the land being tested) 3. Mobile number (for receiving soil health card SMS updates) For subsidised micronutrients and seeds: 1. Aadhaar Card 2. RTC / Pahani 3. Bank passbook (for DBT credit of subsidy)",
+    "word_count": 350,
+    "metadata": {
+      "scheme": "Bhoochetana",
+      "full_name": "Bhoochetana — Soil Health and Productivity Programme",
+      "section": "SCHEME NAME: Bhoochetana (ಭೂಚೇತನ)",
+      "type": "soil_health",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "soil testing, soil health card, micronutrient, zinc, boron, free testing, bhoochetana, fertilizer recommendation",
+      "crops": "paddy, ragi, maize, arecanut, coffee, tomato, groundnut",
+      "infra": "",
+      "source_file": "ka_bhoochetana_soil_health.txt"
+    }
+  },
+  {
+    "id": "chunk_0004",
+    "text": "[SCHEME: Bhoochetana]\n[SECTION: Step 2: Soil Sample Collection]\nAgriculture Assistant (AA) guides you on HOW to collect soil properly: - Collect from 8 to 10 spots in your field (zigzag pattern) - Collect from 6 inches depth (not surface) - Mix all samples together — take 500 grams of this mixed sample - Put in the provided bag and label with your name, survey number, crop you plan to grow IMPORTANT: Collect soil BEFORE applying any fertilizer for the new season.",
+    "word_count": 73,
+    "metadata": {
+      "scheme": "Bhoochetana",
+      "full_name": "Bhoochetana — Soil Health and Productivity Programme",
+      "section": "Step 2: Soil Sample Collection",
+      "type": "soil_health",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "soil testing, soil health card, micronutrient, zinc, boron, free testing, bhoochetana, fertilizer recommendation",
+      "crops": "paddy, ragi, maize, arecanut, coffee, tomato, groundnut",
+      "infra": "",
+      "source_file": "ka_bhoochetana_soil_health.txt"
+    }
+  },
+  {
+    "id": "chunk_0005",
+    "text": "[SCHEME: Bhoochetana]\n[SECTION: Step 6: Apply as Recommended]\nApply fertilizers as per card recommendation. Expected yield improvement: 20% to 30%. SOIL HEALTH CARD VALIDITY: - Card is valid for 2 to 3 years - Soil is re-tested every 3 years under government's periodic plan - If your soil changes significantly (new land, changed crops), request fresh testing MOST COMMON DEFICIENCIES FOUND IN HASSAN DISTRICT: Zinc deficiency: Very common in maidan soils. Causes paddy and ragi to turn yellowish. Fix: Apply zinc sulphate 25 kg per hectare. Boron deficiency: Common in coffee and arecanut growing areas. Causes poor fruit set. Fix: Foliar spray of borax. Sulphur deficiency: Groundnut and mustard soils. Fix: Apply gypsum or single super phosphate. Iron deficiency: Sandy soils. Fix: Apply ferrous sulphate foliar spray. CROPS IN HASSAN THAT BENEFIT MOST FROM BHOOCHETANA: PADDY: Zinc application increases paddy yield by 15% to 25% in most Hassan soils RAGI: Zinc and boron correction increases ragi yield significantly MAIZE: Zinc, zinc, zinc — most maize soils in Hassan are zinc deficient ARECANUT: Boron deficiency is common — causes \"kole roga\" (button shedding) — corrected by borax COFFEE: Micronutrient deficiency visible as yellow leaves — foliar sprays recommended VEGETABLES (TOMATO, BEANS): Boron needed for fruit set — deficiency causes flower drop MOBILE SOIL TESTING VANS: Karnataka agriculture department runs Mobile Soil Testing Vans that visit villages periodically. The van comes to your village — you bring your soil sample — testing done on the spot and results given the same day. Watch for announcements at your RSK or gram panchayat about van visit schedule. IMPORTANT NOTES: - The scheme is completely FREE for soil testing — do not pay anyone to get soil tested - Soil Health Card is the MOST VALUABLE document for improving your farming — use the recommendations - Do not just collect samples from one spot — mix from 8 to 10 spots for accurate results - Soil testing done in BLACK COTTON SOIL areas needs special instructions — ask the AA - Bhoochetana results have been verified: districts where farmers followed soil health card recommendations saw 20-30% yield increase within 2 seasons RELATED SCHEMES: - Raitha Siri for Rs. 10,000/hectare for ragi farmers - PMKSY for drip irrigation (healthy soil + efficient water = maximum yield) - PKVY / Savayava Bhagya for organic farming (soil health improvement through organic methods) - KCC Kisan Credit Card for loan to purchase recommended fertilizers",
+    "word_count": 397,
+    "metadata": {
+      "scheme": "Bhoochetana",
+      "full_name": "Bhoochetana — Soil Health and Productivity Programme",
+      "section": "Step 6: Apply as Recommended",
+      "type": "soil_health",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "soil testing, soil health card, micronutrient, zinc, boron, free testing, bhoochetana, fertilizer recommendation",
+      "crops": "paddy, ragi, maize, arecanut, coffee, tomato, groundnut",
+      "infra": "",
+      "source_file": "ka_bhoochetana_soil_health.txt"
+    }
+  },
+  {
+    "id": "chunk_0006",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME NAME: Coffee Board of India Schemes for Karnataka Coffee Farmers]\nTYPE: Plantation Subsidy + Insurance + Post-Harvest + Market Support GOVERNMENT: Government of India — Ministry of Commerce and Industry IMPLEMENTING BODY: Coffee Board of India REGIONAL OFFICE: Coffee Board Regional Office — Hassan, Sakleshpur (Hassan district is part of Coffee Board's jurisdiction) WEBSITE: indiacoffee.org HELPLINE: 1800-425-3553 (Toll Free) OVERVIEW: The Coffee Board of India is the primary body supporting coffee farmers in Hassan, Kodagu, and Chikkamagaluru — the three districts that together produce about 70% of India's coffee. Hassan district (especially Sakleshpur, Alur, and Belur taluks) is a major Robusta coffee growing region. The Coffee Board provides subsidies for replanting, irrigation, post-harvest equipment, organic certification, and weather-based insurance — all specific to registered coffee growers. COFFEE IN HASSAN DISTRICT: Major coffee growing taluks: Sakleshpur, Alur, Belur (Malnad zone) Types grown: Robusta (dominant in Hassan), some Arabica in higher altitude areas Intercropping: Coffee with arecanut, pepper, cardamom, banana — integrated malnad farming system Hassan + Kodagu + Chikkamagaluru = approximately 70% of India's coffee production",
+    "word_count": 165,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME NAME: Coffee Board of India Schemes for Karnataka Coffee Farmers",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0007",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME 1: COFFEE REPLANTING SUBSIDY]\nWHAT IT IS: Old coffee plants (over 40 years) lose productivity. Replanting with high-yielding disease-resistant varieties is subsidised. VARIETIES PROMOTED: Robusta: Sln 9 (Selection 9) — high yielding, wilt-resistant Arabica: Selection 5B (S.795) — good quality, disease resistant CxR hybrids: Disease-resistant, high yield",
+    "word_count": 43,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME 1: COFFEE REPLANTING SUBSIDY",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0008",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SUBSIDY AMOUNT]\n- Replanting subsidy: Rs. 15,000 to Rs. 40,000 per hectare depending on variety and density - Includes cost of: certified saplings, shade tree establishment, soil preparation inputs ELIGIBILITY: - Registered coffee grower with CGRC - Coffee plantation area eligible for replanting (plants over 40 years or severely diseased) - Minimum 0.5 hectare to apply REQUIRED DOCUMENTS: 1. CGRC (Coffee Grower Registration Certificate) 2. RTC / Pahani showing coffee land area 3. Aadhaar and bank passbook 4. Field inspection report from Coffee Board officer",
+    "word_count": 83,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SUBSIDY AMOUNT",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0009",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SUBSIDY]\n- 50% subsidy on drip irrigation system cost for coffee farms - Special Coffee Board subsidy — SEPARATE from PMKSY subsidy - Together (PMKSY + Coffee Board): farmer may get up to 75% subsidy for coffee drip system - Also: Sprinkler systems for shade regulation and moisture maintenance ELIGIBILITY: Registered coffee grower with CGRC, plantation above 0.5 hectare",
+    "word_count": 58,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SUBSIDY",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0010",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME 4: SHADE TREE PLANTING — FREE SAPLINGS]\nCoffee requires shade trees. Coffee Board provides shade tree saplings FREE: - Silver oak (Grevillea robusta) — most popular shade tree - Dadap (Erythrina lithosperma) — traditional Karnataka shade tree - Rosewood, Musamba, Jackfruit — multi-purpose shade trees Shade trees also help: soil moisture retention, bird habitat, carbon sequestration Getting saplings: Register with Coffee Board office → saplings delivered at planting season",
+    "word_count": 62,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME 4: SHADE TREE PLANTING — FREE SAPLINGS",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0011",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: Subsidy for]\n- Bunding and terracing of steep slopes: 50% subsidy - Stone bunding: 50% subsidy - Grass strips for erosion control: free grass material - Check dams within plantation: 50% subsidy",
+    "word_count": 30,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "Subsidy for",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0012",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME 6: POST-HARVEST EQUIPMENT SUBSIDY]\nFreshly harvested coffee cherries must be processed within 24-48 hours or quality deteriorates. Equipment subsidised: - Pulping machines (removes cherry skin): 25% to 50% subsidy - Fermentation tanks: construction subsidy - Drying platforms (raised beds): 25% subsidy - Mechanical dryers (for rainy season): 25% subsidy - Coffee huller (removes parchment): 25% subsidy - Grading machine: 25% subsidy These reduce post-harvest loss and improve quality — resulting in higher price for farmer's coffee.",
+    "word_count": 72,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME 6: POST-HARVEST EQUIPMENT SUBSIDY",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0013",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME 7: WEATHER-BASED CROP INSURANCE FOR COFFEE (WBCI)]\nCoffee is highly vulnerable to: unusual drought during flowering (Jan-Feb), excessive rain during harvest (Oct-Nov), hailstorm. Coffee Board and insurance companies offer Weather-Based Crop Insurance for coffee. PREMIUM: Farmer pays small premium (amount varies each season — check with Coffee Board office) COVERAGE: Compensation paid based on weather station data (automatic trigger — no individual claim needed) WHEN TRIGGERED: If rainfall below/above threshold during critical periods, or if temperature exceeds/falls below defined limits",
+    "word_count": 73,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME 7: WEATHER-BASED CROP INSURANCE FOR COFFEE (WBCI)",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0014",
+    "text": "[SCHEME: Coffee_Board]\n[SECTION: SCHEME 8: ORGANIC COFFEE CERTIFICATION SUPPORT]\nOrganic coffee sells at 20% to 40% premium in international markets. Coffee Board helps farmers get: - PGS (Participatory Guarantee System) organic certification - NPOP (National Programme for Organic Production) certification Financial assistance: - Training and documentation support - Soil and water testing for organic compliance - Rs. 10,000 to Rs. 20,000 support for certification process MINIMUM SUPPORT PRICE (MSP) FOR COFFEE: Coffee Board announces MSP for both Robusta and Arabica cherry/parchment. Farmers with CGRC can sell at Coffee Board curing works at MSP — price protection against market crash. In Hassan: Coffee Board's Curing Works or collection centres in Sakleshpur and Alur Current MSP: Check with Coffee Board office each season (price changes based on international market) REQUIRED DOCUMENTS (general for all Coffee Board schemes): 1. CGRC — Coffee Grower Registration Certificate (primary ID for all Coffee Board schemes) 2. Aadhaar Card 3. RTC / Pahani (land record showing coffee on that survey number) 4. Bank passbook 5. Two passport size photographs 6. For insurance: CGRC + area declaration form COFFEE BOARD OFFICES IN AND NEAR HASSAN: - Coffee Board Regional Office: Hassan city - Coffee Board Sub-Office: Sakleshpur (most accessible for Sakleshpur coffee farmers) - Coffee Board Sub-Office: Alur and Belur (for those taluks) - Coffee Board Extension Centre: Mudigere (for farmers on Hassan-Chikkamagaluru border) IMPORTANT NOTES: - GET YOUR CGRC FIRST — without it no Coffee Board scheme is accessible - CGRC renewal every 3 years — don't let it lapse - Coffee Board schemes are SEPARATE from state agriculture department schemes — you can access both - For drip irrigation: apply to both Coffee Board (50%) AND PMKSY simultaneously — combined subsidy possibility - Organic certification takes 3 years — start the process early RELATED SCHEMES: - PMKSY for additional drip irrigation subsidy (can combine with Coffee Board drip subsidy) - NHM (National Horticulture Mission) for shade tree and intercrop (pepper, cardamom, banana) - Karnataka Arecanut Subsidy (for areca intercropped with coffee) - KCC Kisan Credit Card for annual working capital (pesticides, fertilizers, labour for coffee) - PMFBY for crop insurance on other crops on the same farm",
+    "word_count": 352,
+    "metadata": {
+      "scheme": "Coffee_Board",
+      "full_name": "Coffee Board of India Schemes — Hassan / Sakleshpur",
+      "section": "SCHEME 8: ORGANIC COFFEE CERTIFICATION SUPPORT",
+      "type": "plantation",
+      "state": "karnataka",
+      "govt": "central",
+      "tags": "coffee, sakleshpur, alur, belur, cgrc, replanting, rejuvenation, coffee insurance, coffee msp, robusta, arabica",
+      "crops": "coffee, pepper, cardamom",
+      "infra": "pulping machine, drip irrigation, drying platform, shade tree",
+      "source_file": "ka_coffee_board_schemes.txt"
+    }
+  },
+  {
+    "id": "chunk_0015",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: GENERAL]\nDOCUMENT TYPE: Crop-to-Scheme Quick Reference — Hassan District, Karnataka PURPOSE: When a farmer mentions a specific crop, this document helps identify all relevant schemes REGION: Hassan District, Karnataka (also applicable broadly across Karnataka) HELPLINE: 155333 (Raitha Samparka Kendra) THIS DOCUMENT MAPS EACH MAJOR CROP TO ALL APPLICABLE SCHEMES",
+    "word_count": 48,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "GENERAL",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0016",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: RAGI (Finger Millet / ರಾಗಿ)]\nGrown in: Holenarasipur, Arakalagudu, Channarayapatna, Arkalgud taluks of Hassan SCHEMES APPLICABLE: 1. RAITHA SIRI (Karnataka): Rs. 10,000 per hectare CASH INCENTIVE directly to bank — apply at RSK after sowing 2. PM-KISAN (Central): Rs. 6,000 per year for all farmer families — apply at pmkisan.gov.in 3. PMFBY (Central): Crop insurance at 2% premium — apply at bank before July 31 for Kharif 4. NFSM Nutri-Cereals (Central): Subsidised certified ragi seeds (GPU-66, ML-365) at 50% cost — from RSK 5. Krishi Bhagya (Karnataka): Farm pond for protective irrigation of ragi in October — apply at RSK 6. Bhoochetana (Karnataka): Free soil testing + subsidised zinc for yield improvement — from RSK or soil testing lab 7. KCC (Central/Bank): Kisan Credit Card for input purchase (seeds, fertilizer) at 4% interest 8. Farm Mechanisation (Karnataka): Subsidised thresher for ragi at 50% (general) / 90% (SC/ST)",
+    "word_count": 142,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: RAGI (Finger Millet / ರಾಗಿ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0017",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: PADDY / RICE (ಭತ್ತ)]\nGrown in: Holenarasipur (Hemavathy command area), Channarayapatna, Hassan taluk SCHEMES APPLICABLE: 1. PM-KISAN (Central): Rs. 6,000 per year — apply at pmkisan.gov.in 2. PMFBY (Central): Crop insurance at 2% premium — apply before July 31 (Kharif) / Dec 31 (Rabi) 3. KCC (Central/Bank): Crop loan at 4% effective interest — apply at nearest bank 4. PMKSY (Central): Drip or sprinkler irrigation subsidy 55-75% — for water-efficient paddy (SRI method) 5. Bhoochetana (Karnataka): Free soil test + zinc sulphate subsidy (zinc deficiency very common in paddy soils) 6. Farm Mechanisation (Karnataka): Paddy transplanter, combined harvester at 50%/90% subsidy 7. NFSM (Central): Paddy demonstration plots, certified seeds of fine varieties (Jyothi, BPT-5204) at 50% subsidy 8. MSP Procurement: Sell paddy at Minimum Support Price at Hassan or Holenarasipur APMC when market price falls",
+    "word_count": 131,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: PADDY / RICE (ಭತ್ತ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0018",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: SUGARCANE (ಕಬ್ಬು)]\nGrown in: Channarayapatna, Holenarasipur taluks SCHEMES APPLICABLE: 1. PM-KISAN (Central): Rs. 6,000 per year 2. PMFBY (Central): Crop insurance for sugarcane — apply at bank 3. KCC (Central/Bank): Crop loan — sugarcane needs high capital input; KCC essential 4. PMKSY (Central): Drip irrigation subsidy 55% general / 75% SC/ST — drip saves 30% water in sugarcane 5. State SAP (Karnataka): State Advised Price for sugarcane announced every season — sell to nearest sugar factory at SAP 6. Farm Mechanisation: Sugarcane ratoon management equipment at subsidy DOCUMENTS: Aadhaar, RTC/Pahani, Bank passbook",
+    "word_count": 90,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: SUGARCANE (ಕಬ್ಬು)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0019",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: MAIZE (ಮೆಕ್ಕೆ ಜೋಳ)]\nGrown in: Holenarasipur, Channarayapatna taluks increasingly SCHEMES APPLICABLE: 1. PM-KISAN (Central): Rs. 6,000 per year 2. PMFBY (Central): Crop insurance for maize at 2% premium 3. KCC (Central/Bank): Input loan at 4% effective interest 4. NFSM (Central): Certified hybrid maize seed (HQPM-1) at 50% subsidy from RSK 5. Bhoochetana (Karnataka): Zinc sulphate for maize (zinc deficiency is most common deficiency in Hassan maize fields) 6. Farm Mechanisation: Maize sheller, thresher at 50%/90% subsidy",
+    "word_count": 73,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: MAIZE (ಮೆಕ್ಕೆ ಜೋಳ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0020",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: COFFEE (ಕಾಫಿ)]\nGrown in: Sakleshpur, Alur, Belur taluks (Malnad zone) SCHEMES APPLICABLE: 1. Coffee Board Replanting Subsidy: Rs. 15,000 to Rs. 40,000 per hectare for old plantations — MUST HAVE CGRC 2. Coffee Board Rejuvenation: Rs. 10,000 to Rs. 20,000 per hectare for stumping 3. Coffee Board Drip Irrigation: 50% subsidy on drip system for coffee 4. Coffee Board Weather Insurance: Weather-based crop insurance for coffee — enroll before flowering 5. Coffee Board MSP: Sell at minimum support price at Sakleshpur/Hassan Coffee Board office 6. PMKSY (Central): Drip irrigation — additional 55% subsidy (can combine with Coffee Board drip subsidy) 7. KCC (Central/Bank): Annual working capital for coffee inputs (Rs. 40,000 to Rs. 80,000 per hectare per year) 8. NHM (National Horticulture Mission): For intercropped fruits (banana, orange) and pepper 9. Soil Conservation (Coffee Board): Bunding and terracing on hilly coffee land — 50% subsidy PRIMARY STEP: Register with Coffee Board and get CGRC — this unlocks all Coffee Board schemes. DOCUMENTS: CGRC, Aadhaar, RTC/Pahani, Bank passbook",
+    "word_count": 165,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: COFFEE (ಕಾಫಿ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0021",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: ARECANUT (ಅಡಿಕೆ)]\nGrown in: Sakleshpur, Alur, Belur, Hassan taluks SCHEMES APPLICABLE: 1. NHM Karnataka (Horticulture): New arecanut plantation subsidy Rs. 60,000 per hectare (general) — apply at District Horticulture Office 2. NHM Drip Irrigation for Arecanut: 75% subsidy on drip (SC/ST: 90%) — special high rate for plantation crop 3. Disease Management Subsidy: Rs. 4,000 per hectare for Yellow Leaf Disease and Fruit Rot control inputs 4. PM-KUSUM (Central): Solar pump for arecanut irrigation — farmer pays only 10% 5. NHM Post-harvest: Arecanut dehusking machine and drying platform at 50% subsidy 6. KCC (Central/Bank): Working capital for arecanut at 4% interest — arecanut needs Rs. 30,000 to Rs. 60,000 input per hectare 7. PMFBY: Crop insurance for arecanut where notified — check with district horticulture office IMPORTANT: Arecanut needs water year-round — MOST CRITICAL need is irrigation. Apply PM-KUSUM for solar pump AND NHM for drip together. DOCUMENTS: Aadhaar, RTC/Pahani, Bank passbook, Caste certificate",
+    "word_count": 152,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: ARECANUT (ಅಡಿಕೆ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0022",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: BLACK PEPPER (ಕಾಳುಮೆಣಸು)]\nGrown as: Intercrop with arecanut and coffee in Malnad zone SCHEMES APPLICABLE: 1. NHM (National Horticulture Mission): Pepper plantation subsidy — 50% for general, 75% SC/ST 2. NHM Drip Irrigation: 55% to 75% subsidy (pepper grown on arecanut standards — drip at base) 3. KCC: Working capital for pepper inputs 4. PMFBY: Crop insurance if pepper is a notified crop in your district",
+    "word_count": 63,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: BLACK PEPPER (ಕಾಳುಮೆಣಸು)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0023",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: TOMATO (ಟೊಮೆಟೊ)]\nGrown in: Hassan town surroundings, Sakleshpur transition areas SCHEMES APPLICABLE: 1. NHM Vegetables: 50% subsidy on certified tomato transplant/seed cost 2. PMKSY Drip: 55% to 75% subsidy on drip irrigation — drip essential for tomato, reduces disease 3. PMFBY: Crop insurance for tomato if notified in your area — check district agriculture office 4. PM-KISAN: Rs. 6,000 per year 5. KCC: Working capital (tomato is a high-input crop) 6. AIF: If you want small cold storage for tomato — loan at 3% subvention 7. Poly House Subsidy (Karnataka): 50% subsidy for poly house construction — grow off-season tomato at premium price",
+    "word_count": 101,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: TOMATO (ಟೊಮೆಟೊ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0024",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: COCONUT (ತೆಂಗು)]\nGrown in: Transition zone of Hassan — Holenarasipur, parts of Hassan taluk SCHEMES APPLICABLE: 1. NHM Coconut: 50% subsidy for new coconut plantation establishment 2. PMKSY Drip: Drip irrigation for coconut at 55-75% subsidy 3. Coconut Development Board: Additional schemes for registered coconut growers (contact Coconut Board regional office) 4. PM-KUSUM: Solar pump for coconut irrigation 5. PM-KISAN: Rs. 6,000 per year",
+    "word_count": 62,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: COCONUT (ತೆಂಗು)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0025",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: BANANA (ಬಾಳೆ)]\nGrown in: Malnad zone (shade/border crop), transition zone (commercial) SCHEMES APPLICABLE: 1. NHM Banana: 50% subsidy on tissue culture banana planting material (Grand Naine, Robusta varieties) 2. PMKSY Drip: Drip irrigation essential for banana — 55-75% subsidy 3. PMFBY: Crop insurance for banana 4. PM-KISAN: Rs. 6,000 per year 5. KCC: Working capital — banana is capital-intensive crop",
+    "word_count": 58,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: BANANA (ಬಾಳೆ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0026",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: CROP: HORSEGRAM (ಹುರುಳಿ)]\nGrown in: Dryland areas of Hassan maidan taluks — drought tolerant pulse SCHEMES APPLICABLE: 1. PM-KISAN: Rs. 6,000 per year 2. PMFBY: Crop insurance if notified 3. NFSM Pulses: Subsidised certified seeds of improved horsegram variety 4. Bhoochetana: Soil health improvement — horsegram improves soil nitrogen naturally",
+    "word_count": 47,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "CROP: HORSEGRAM (ಹುರುಳಿ)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0027",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: BORE WELL]\nBEST SCHEMES FOR BOREWELL IN HASSAN: 1. Ganga Kalyana Yojana (Karnataka State): - Minority farmers: COMPLETELY FREE borewell + pump + electrification (Rs. 2 to 3.5 lakh package) - SC/ST farmers: Fully subsidised via SC/ST Development Corporation - Apply: KMDCL or Zilla Panchayat 2. Minor Irrigation Department (Karnataka): - General farmers: 50% to 75% subsidy on borewell - Apply: District Minor Irrigation Office Hassan 3. After borewell — combine with PM-KUSUM: Replace diesel pump with solar pump paying only 10% 4. After borewell — combine with PMKSY Drip: Install drip using borewell water at 55-75% subsidy DOCUMENTS FOR BOREWELL: Aadhaar, RTC/Pahani (showing land has no existing irrigation), Bank passbook, Caste/community certificate, Income certificate",
+    "word_count": 113,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: BORE WELL",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0028",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: FARM POND / WATER STORAGE]\nBEST SCHEME: Krishi Bhagya (Karnataka State) - SC/ST: 90% subsidy on farm pond + polythene lining FREE + pump set subsidy - General: 80% subsidy on farm pond package (Rs. 1,75,000 total) + lining FREE - For rainfed lands only — not for command area Apply at: RSK (Raitha Samparka Kendra)",
+    "word_count": 51,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: FARM POND / WATER STORAGE",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0029",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: DRIP IRRIGATION / SPRINKLER]\nBEST SCHEME: PMKSY (Central) + Karnataka state top-up - General farmers: 55% subsidy - SC/ST / Small-Marginal: 75% subsidy - Plantation crops (arecanut, coffee, coconut): Special higher rates Apply at: District Horticulture Office or RSK",
+    "word_count": 35,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: DRIP IRRIGATION / SPRINKLER",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0030",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: SOLAR PUMP]\nBEST SCHEME: PM-KUSUM Component B (Central + State) - All farmers: Farmer pays only 10% of solar pump cost - Central: 30% + State: 30% + Bank loan: 30% = farmer's 10% Apply at: KREDL office (Karnataka Renewable Energy Development Limited) or visit sevasindhu.karnataka.gov.in",
+    "word_count": 44,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: SOLAR PUMP",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0031",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: FARM EQUIPMENT (TRACTOR / TILLER / HARVESTER)]\nBEST SCHEME: Karnataka Farm Mechanisation (State) + Central SMAM - SC/ST farmers: 90% subsidy — DO NOT MISS THIS - General farmers: 50% subsidy - Cannot buy? Rent from Krishi Yantra Dhare CHC at your hobli Apply at: RSK or agrimachinery.nic.in",
+    "word_count": 41,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: FARM EQUIPMENT (TRACTOR / TILLER / HARVESTER)",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0032",
+    "text": "[SCHEME: Crop_Scheme_Index]\n[SECTION: INFRASTRUCTURE CATEGORY: LIVESTOCK / DAIRY]\nBEST SCHEME: Pashu Bhagya (Karnataka State) - SC/ST: 50% subsidy on Rs. 1.2 lakh loan for 2 cross-bred cows - General SF/MF: 25% subsidy - Zero-interest loan up to Rs. 50,000 for cattle feed through cooperative bank - Join KMF milk cooperative for guaranteed milk price Apply at: Taluk Veterinary Hospital or Animal Husbandry Department",
+    "word_count": 55,
+    "metadata": {
+      "scheme": "Crop_Scheme_Index",
+      "full_name": "Hassan District — Crop to Scheme Quick Reference Index",
+      "section": "INFRASTRUCTURE CATEGORY: LIVESTOCK / DAIRY",
+      "type": "index",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "ragi schemes, paddy schemes, coffee schemes, arecanut schemes, sugarcane, maize, tomato, borewell, farm pond, equipment, livestock, hassan, crop mapping",
+      "crops": "ragi, paddy, coffee, arecanut, sugarcane, maize, tomato, banana, coconut, horsegram, pepper, groundnut",
+      "infra": "borewell, farm pond, drip, solar pump, tractor, dairy",
+      "source_file": "ka_crop_scheme_mapping.txt"
+    }
+  },
+  {
+    "id": "chunk_0033",
+    "text": "[SCHEME: Ganga_Kalyana]\n[SECTION: SCHEME NAME: Ganga Kalyana Yojana (ಗಂಗಾ ಕಲ್ಯಾಣ ಯೋಜನೆ)]\nTYPE: Free Borewell / Open Well + Pump Set for Irrigation GOVERNMENT: Karnataka State Government IMPLEMENTING AGENCY: Karnataka Minorities Development Corporation Limited (KMDCL) — for minority communities; SC/ST Corporations for SC/ST farmers; Minor Irrigation Department for general farmers WEBSITE: kmdcl.karnataka.gov.in (for minority), sevasindhu.karnataka.gov.in APPLY AT: District office of respective corporation OR Seva Sindhu online portal HELPLINE: KMDCL: 080-22860999 / WhatsApp: 08277799990 OVERVIEW: Ganga Kalyana Yojana provides free or heavily subsidised borewell drilling and open well digging with pump sets and electrification to farmers who have no irrigation facility on their agricultural land. This is one of Karnataka's most important schemes for water access — a borewell worth Rs. 1.5 lakh to Rs. 3.5 lakh is provided at zero or minimal cost to eligible farmers.",
+    "word_count": 124,
+    "metadata": {
+      "scheme": "Ganga_Kalyana",
+      "full_name": "Ganga Kalyana Yojana — Free Borewell and Pump Scheme",
+      "section": "SCHEME NAME: Ganga Kalyana Yojana (ಗಂಗಾ ಕಲ್ಯಾಣ ಯೋಜನೆ)",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "borewell, bore well, free borewell, pump set, minority, sc st, groundwater, electrification, lift irrigation",
+      "crops": "",
+      "infra": "borewell, bore well, pump set, electrification, lift irrigation",
+      "source_file": "ka_ganga_kalyana_borewell.txt"
+    }
+  },
+  {
+    "id": "chunk_0034",
+    "text": "[SCHEME: Ganga_Kalyana]\n[SECTION: WHAT YOU GET FOR FREE / HEAVILY SUBSIDISED]\n1. Borewell drilling (bore hole up to required depth) 2. Casing pipe installation 3. Pump set (submersible or centrifugal) matching bore depth 4. Electrification of borewell (Rs. 50,000 for electricity connection) 5. In some cases: pipeline from nearby river/canal to farm (lift irrigation)",
+    "word_count": 43,
+    "metadata": {
+      "scheme": "Ganga_Kalyana",
+      "full_name": "Ganga Kalyana Yojana — Free Borewell and Pump Scheme",
+      "section": "WHAT YOU GET FOR FREE / HEAVILY SUBSIDISED",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "borewell, bore well, free borewell, pump set, minority, sc st, groundwater, electrification, lift irrigation",
+      "crops": "",
+      "infra": "borewell, bore well, pump set, electrification, lift irrigation",
+      "source_file": "ka_ganga_kalyana_borewell.txt"
+    }
+  },
+  {
+    "id": "chunk_0035",
+    "text": "[SCHEME: Ganga_Kalyana]\n[SECTION: SUBSIDY AMOUNTS (2024-25)]\n- Hassan and most other districts: Rs. 2,00,000 to Rs. 3,00,000 total package - Bengaluru Urban, Bengaluru Rural, Ramanagara, Kolar, Chikkaballapur, Tumkur: Rs. 3,50,000 total - Individual borewell: Rs. 1,50,000 to Rs. 3,00,000 depending on depth - Open well (digging): Rs. 1,00,000 for individual / Rs. 2,00,000 for group of farmers - Electrification deposit: Rs. 50,000 included in package - Lift irrigation (group of farmers from river): Rs. 4,00,000 for 8 acres / Rs. 6,00,000 for 15 acres group For eligible minority, SC/ST farmers: ENTIRE COST IS TREATED AS SUBSIDY — farmer pays NOTHING. ELIGIBILITY: VERSION 1 — FOR MINORITY COMMUNITY FARMERS (KMDCL scheme): Communities eligible: Muslims, Christians, Jains, Sikhs, Buddhists, Parsis, Jews - Permanent resident of Karnataka - Small or marginal farmer (land 1.20 acres minimum to 5 acres maximum) - No existing irrigation facility on the land - Annual family income from ALL sources: not more than Rs. 96,000 (rural) / Rs. 1,03,000 (urban) - Age: 18 to 55 years - Should not have benefited from any scheme of the same corporation previously - Not a central or state government employee - Agricultural land must be in the farmer's own name VERSION 2 — FOR SC/ST FARMERS: Implemented through Karnataka SC/ST Development Corporation or Zilla Panchayat - Must belong to Scheduled Caste or Scheduled Tribe (caste certificate mandatory) - Small or marginal farmer with agricultural land - Land in farmer's name with no existing irrigation - Income limit: approximately Rs. 1,20,000 per year (varies) - Subsidy: Rs. 1,50,000 to Rs. 3,50,000 — entire cost covered VERSION 3 — GENERAL CATEGORY (Minor Irrigation Department): - All Karnataka farmers with agricultural land - Land must have no existing irrigation source - Subsidy: 50% to 75% of borewell drilling cost - Apply at District Minor Irrigation Office REQUIRED DOCUMENTS: FOR MINORITY FARMERS (KMDCL): 1. Aadhaar Card 2. Minority community certificate / Religion proof (ration card, religious institution letter) 3. Caste / community certificate (from tahsildar) 4. Income certificate — annual income proof (from tahsildar or gram panchayat) 5. Land ownership document — RTC / Pahani / 7/12 extract 6. Bank passbook (nationalised bank or cooperative bank) 7. Two passport size photographs 8. Self-declaration form — that no existing irrigation facility exists on the land 9. Age proof (Aadhaar or SSLC certificate) FOR SC/ST FARMERS: 1. Aadhaar Card 2. Caste certificate (SC or ST — from tahsildar) 3. RTC / Pahani (land records) 4. Income certificate 5. Bank passbook 6. Two passport size photographs 7. Self-declaration: no existing irrigation on land FOR GENERAL FARMERS (Minor Irrigation): 1. Aadhaar Card 2. RTC / Pahani 3. Bank passbook 4. Site location sketch (where borewell to be drilled) 5. Two passport size photographs",
+    "word_count": 448,
+    "metadata": {
+      "scheme": "Ganga_Kalyana",
+      "full_name": "Ganga Kalyana Yojana — Free Borewell and Pump Scheme",
+      "section": "SUBSIDY AMOUNTS (2024-25)",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "borewell, bore well, free borewell, pump set, minority, sc st, groundwater, electrification, lift irrigation",
+      "crops": "",
+      "infra": "borewell, bore well, pump set, electrification, lift irrigation",
+      "source_file": "ka_ganga_kalyana_borewell.txt"
+    }
+  },
+  {
+    "id": "chunk_0036",
+    "text": "[SCHEME: Ganga_Kalyana]\n[SECTION: Step 4: Rest of process same as above]\nIMPORTANT: BOREWELL LOCATION SELECTION: You cannot just drill anywhere. A government geologist identifies the best drilling point on your farm using scientific survey (hydro-geological survey). Success of borewell (getting water) depends on choosing the right location. The government bears the risk — if the borewell fails (no water found), in many cases a second attempt is made at no extra cost. WHAT IF WATER IS NOT FOUND IN BOREWELL: If borewell yields insufficient water: - Report to KMDCL/implementing agency - Second location may be identified and re-drilled - In some cases, farmer is given lift irrigation alternative (pipeline from river/canal) LIFT IRRIGATION (GROUP OPTION): If individual borewell is not feasible (no groundwater), group of farmers near a river/canal/tank can apply for LIFT IRRIGATION: - Pump installed at water source - Pipeline runs to group of farms - Cost: Rs. 4 lakh for up to 8 acres group / Rs. 6 lakh for 15 acres group - Entire cost as subsidy for eligible communities HASSAN DISTRICT CONTEXT: In Hassan, borewell drilling depth varies by taluk: - Malnad zone (Sakleshpur, Alur, Belur): Rocky terrain, drilling harder, cost higher (200-400 feet typical) - Maidan zone (Holenarasipur, Channarayapatna): Hard rock zone, 200-350 feet typical - Good groundwater available in Hemavathy command areas but those farmers have canal access Apply early — annual targets fill up quickly. Contact: - KMDCL District Office Hassan (for minority farmers) - Zilla Panchayat Hassan office (for SC/ST farmers) - District Minor Irrigation Office Hassan (for general farmers) AFTER GETTING BOREWELL — COMBINE WITH: - PM-KUSUM Component B: Replace diesel pump with solar pump — farmer pays only 10% of solar pump cost - PMKSY: Install drip irrigation using borewell water — 55% to 75% subsidy - KCC: Take Kisan Credit Card to fund irrigation infrastructure cost (farmer's share) IMPORTANT NOTES: - Scheme targets are limited per year — apply as early as possible (April-May) - Do not drill borewell on your own and expect reimbursement — must get prior approval - Borewell once drilled under scheme cannot be transferred or sold - Regular maintenance of pump is farmer's responsibility after installation - If you are in a dark zone (over-exploited groundwater area), borewell may not be permitted — check with Minor Irrigation office first RELATED SCHEMES: - Krishi Bhagya (farm pond) for rainfed farmers who cannot get borewell - PM-KUSUM for solar pump to run the borewell for free - PMKSY for drip irrigation using borewell water - KCC Kisan Credit Card for loan to pay farmer's share",
+    "word_count": 419,
+    "metadata": {
+      "scheme": "Ganga_Kalyana",
+      "full_name": "Ganga Kalyana Yojana — Free Borewell and Pump Scheme",
+      "section": "Step 4: Rest of process same as above",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "borewell, bore well, free borewell, pump set, minority, sc st, groundwater, electrification, lift irrigation",
+      "crops": "",
+      "infra": "borewell, bore well, pump set, electrification, lift irrigation",
+      "source_file": "ka_ganga_kalyana_borewell.txt"
+    }
+  },
+  {
+    "id": "chunk_0037",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: SCHEME NAME: Krishi Bhagya (ಕೃಷಿ ಭಾಗ್ಯ)]\nTYPE: Farm Pond + Micro-Irrigation + Water Conservation Subsidy GOVERNMENT: Karnataka State Government DEPARTMENT: Department of Agriculture, Government of Karnataka APPLICABLE IN: 131 rainfed taluks across 25 districts — Hassan maidan taluks fully covered WEBSITE: raitamitra.karnataka.gov.in APPLY AT: Nearest Raitha Samparka Kendra (RSK) or Local Agriculture Office HELPLINE: 155333 OVERVIEW: Krishi Bhagya is Karnataka's most impactful scheme for dryland and rainfed farmers. The motto is: \"Save every drop of rainwater, use it to protect your crop.\" Farmers get a farm pond (Krishi Honda) dug on their land to collect monsoon rainwater, then use that stored water for protective irrigation during dry spells in October-December. Over 1 lakh farmers across Karnataka have benefited with Rs. 968 crore spent by the government. WHO IS THIS FOR: Farmers in RAINFED areas who depend on monsoon rain and have no canal or borewell irrigation. If your crops fail or suffer in October-November when rains stop, Krishi Bhagya is designed exactly for you. BEST FOR HASSAN DISTRICT: All maidan taluks of Hassan — Holenarasipur, Arakalagudu, Channarayapatna, Arkalgud, parts of Hassan taluk. These are rainfed zones where ragi, paddy, and vegetables suffer dry spells after September.",
+    "word_count": 190,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "SCHEME NAME: Krishi Bhagya (ಕೃಷಿ ಭಾಗ್ಯ)",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0038",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: COMPONENTS AND SUBSIDY]\nCOMPONENT 1 — FARM POND (Krishi Honda): A pond is excavated on your farm using JCB/earth mover to collect rainwater. Typical pond size: 20m x 15m x 3m OR 30m x 30m x 3m Water storage: 900 cubic metres to 2700 cubic metres (enough to irrigate 1 to 3 acres) Total package cost: Rs. 1,75,000 approximately for full Krishi Bhagya unit",
+    "word_count": 61,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "COMPONENTS AND SUBSIDY",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0039",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: SUBSIDY ON FARM POND]\n- SC/ST farmers: 90% subsidy — farmer pays only 10% - General/OBC farmers: 80% subsidy — farmer pays only 20% Meaning: farmer pays Rs. 17,500 to Rs. 35,000 out of Rs. 1,75,000 total cost COMPONENT 2 — POLYTHENE LINING: The inside of the pond is lined with polythene sheet to prevent seepage. COST: Government provides polythene lining FREE OF COST — farmer pays nothing. Without lining, stored water seeps away within days. Lining makes water available for months. COMPONENT 3 — DIESEL PUMP SET: A pump set to draw water from the pond and take it to the crop.",
+    "word_count": 99,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "SUBSIDY ON FARM POND",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0040",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Subsidy: 50% to 90% depending on category]\nCapacity: 5 HP diesel pump typical for most farm pond sizes COMPONENT 4 — MICRO IRRIGATION (Drip or Sprinkler): After the pond, drip or sprinkler irrigation is connected from pond to crop field. This is on top of PMKSY drip subsidy — combined package gives maximum water efficiency.",
+    "word_count": 48,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Subsidy: 50% to 90% depending on category",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0041",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Subsidy: 50% of shade net cost]\nELIGIBILITY: Who can apply: - Karnataka farmers in rainfed/dryland areas (non-command area) - Minimum land holding: 1 acre (some districts allow 0.5 acre) - Land must be in farmer's name (RTC/Pahani as proof) - Farmer should not have existing borewell or canal irrigation - Both landowner and tenant farmers (with registered lease) can apply Priority order: 1. SC/ST farmers (90% subsidy) 2. Small and marginal farmers — land less than 2 hectares / 5 acres 3. Women farmers 4. General category farmers (80% subsidy) Who CANNOT apply: - Farmers in canal command areas (Hemavathy command area — check with local office) - Farmers who already have functioning borewell/well irrigation - Farmers who already received Krishi Bhagya benefit for same land REQUIRED DOCUMENTS: 1. Aadhaar Card (mandatory) 2. RTC / Pahani — Record of Tenancy and Cultivation (most important — proves you cultivate the land) 3. Bank passbook — Karnataka Grameena Bank or Cooperative Bank preferred 4. Two passport size photographs 5. Caste certificate — for SC/ST farmers (for 90% subsidy) 6. Self-declaration: that the land is rainfed and has no existing irrigation facility 7. Sketch/map of proposed pond location on your farm (simple hand-drawn accepted initially) GET YOUR RTC / PAHANI: - Online: landrecords.karnataka.gov.in (Bhoomi portal) - Offline: Nearest Nadakacheri / Atalji Janasnehi Kendra - Village Accountant (VA) of your village - This is the single most important document — carry it to the RSK",
+    "word_count": 235,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Subsidy: 50% of shade net cost",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0042",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Step 2: Fill Krishi Bhagya Application Form]\nAgriculture Assistant at RSK will help you fill the form. Mention: - Your land survey number and total area - Proposed pond location on your land - Crop you plan to grow using pond water",
+    "word_count": 35,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Step 2: Fill Krishi Bhagya Application Form",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0043",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Step 3: Field Inspection by Agriculture Officer]\nAgriculture Development Officer (ADO) or Agriculture Assistant (AA) visits your farm to: - Verify you own/cultivate the land - Confirm the land is rainfed - Identify the best location for the pond (low area of the field to collect runoff) - Measure and mark the pond dimensions",
+    "word_count": 47,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Step 3: Field Inspection by Agriculture Officer",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0044",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Step 5: Pond Excavation]\nThree options for excavation: Option A: Agriculture department arranges JCB and does excavation directly — farmer does not pay upfront Option B: Farmer hires JCB and gets reimbursed — farmer submits receipts Option C: Some districts process through subsidy to farmer's account first",
+    "word_count": 43,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Step 5: Pond Excavation",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0045",
+    "text": "[SCHEME: Krishi_Bhagya]\n[SECTION: Step 9: Training]\nFarmer trained on: collecting water efficiently in pond, pump operation, drip system maintenance. WHAT CROPS BENEFIT FROM KRISHI BHAGYA IN HASSAN: Ragi: One protective irrigation from pond in October doubles ragi yield. Critical during grain filling stage. Paddy: Protective irrigation in transplanting stage and heading stage from pond water. Vegetables (tomato, beans, onion): Can be grown as 2nd crop using stored pond water October-January. Maize: Protective irrigation during tasseling and grain filling. Groundnut: Water at pod filling stage from pond improves yield significantly. Areca (malnad): Pond water for critical dry months March-May. Horticulture: Banana, papaya, vegetables — high water use but pond gives independence from rains. REAL IMPACT IN HASSAN: Before Krishi Bhagya: Ragi farmer in Holenarasipur — 2 acres — yield 4 to 5 quintals, income Rs. 8,000 After Krishi Bhagya: Same farmer with pond irrigation — yield 8 to 10 quintals, income Rs. 16,000 to Rs. 20,000 Plus: Can now grow 1 acre of vegetables as second crop in October-January using pond water Additional vegetable income: Rs. 30,000 to Rs. 50,000 per season FREQUENTLY ASKED QUESTIONS: Q: Will the pond dry up during summer? A: Pond holds water from July-September monsoon rains. Used for protective irrigation October-December. By Jan-Feb the pond may reduce. Not meant for year-round irrigation — only protective. Q: Can I use the pond for fish farming too? A: Yes, many farmers do integrated fish farming in the pond. No extra subsidy for fish under Krishi Bhagya but fish gives additional income. Check with local fisheries department. Q: What if my land is sloped? A: Pond is best placed at the lowest point of the farm where runoff collects. Officers during inspection will guide the ideal location. Q: How long does the whole process take? A: Application to pond completion: 60 to 120 days depending on district workload. IMPORTANT NOTES: - Budget is limited each year — apply at the start of the financial year (April-May) for best chance - Rainfed status is verified strictly — command area farmers are not eligible - Once approved, excavation must be completed in the same season — do not delay - Pond must be maintained properly — do not convert to other use - Fencing around pond recommended (your cost) to prevent cattle falling in COMBINED SCHEME STRATEGY FOR HASSAN FARMERS: 1. Apply for Krishi Bhagya (farm pond) → get water storage 2. Apply for PMKSY drip (from pond to crop) → use water efficiently 3. Apply for PM-KUSUM solar pump → run drip pump free of diesel cost 4. Apply for PM-KISAN → Rs. 6,000/year income support 5. Apply for PMFBY crop insurance → protect against crop failure This combination transforms a rainfed farmer into an irrigated farmer with zero diesel cost. RELATED SCHEMES: - Ganga Kalyana Yojana for borewell (especially for SC/ST and minority farmers) - PM-KUSUM for solar pump to power irrigation from pond - PMKSY for drip/sprinkler micro-irrigation - Raitha Siri for Rs. 10,000/hectare incentive for ragi",
+    "word_count": 493,
+    "metadata": {
+      "scheme": "Krishi_Bhagya",
+      "full_name": "Krishi Bhagya — Farm Pond and Micro-Irrigation Scheme",
+      "section": "Step 9: Training",
+      "type": "irrigation",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "farm pond, krishi honda, rainwater harvest, rainfed, 80 percent subsidy, polythene lining, dryland",
+      "crops": "ragi, paddy, maize, vegetables, groundnut, areca",
+      "infra": "farm pond, water storage, drip irrigation, pump set, shade net",
+      "source_file": "ka_krishi_bhagya.txt"
+    }
+  },
+  {
+    "id": "chunk_0046",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: SCHEME NAME: Karnataka Farm Mechanisation + Seed and Input Subsidy Schemes]\nTYPE: Equipment Subsidy + Certified Seed Subsidy + Input Subsidy GOVERNMENT: Karnataka State Government DEPARTMENT: Department of Agriculture, Government of Karnataka APPLY AT: Raitha Samparka Kendra (RSK) or District Agriculture Office HELPLINE: 155333 OVERVIEW: Karnataka state provides some of the highest equipment subsidies in India — especially for SC/ST farmers who get up to 90% subsidy on farm machinery. Alongside equipment, Karnataka also provides subsidised certified seeds, bio-fertilizers, micronutrients, and plant protection materials directly to farmers every season through the RSK network.",
+    "word_count": 82,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "SCHEME NAME: Karnataka Farm Mechanisation + Seed and Input Subsidy Schemes",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0047",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: SUBSIDY RATES — KARNATAKA STATE (higher than central SMAM)]\nGeneral farmers: 50% subsidy on listed farm equipment SC/ST farmers: 90% subsidy on farm machinery (VERY HIGH — unique to Karnataka) Mini tractor for SC/ST: 90% subsidy OR maximum Rs. 2,00,000 — whichever is less EQUIPMENT COVERED WITH SUBSIDY: Tractors (below 40 HP): - General: 25% to 50% subsidy — up to Rs. 45,000 maximum - SC/ST: 90% subsidy — up to Rs. 2,00,000 maximum (massive difference) Power Tiller (8 to 12 HP): - General: 40% to 50% subsidy - SC/ST: 90% subsidy Rotavator: - General: 40% subsidy — up to Rs. 30,000 - SC/ST: 90% subsidy Seed Drill / Zero Till Seed Drill: - 50% subsidy for all farmers Self-Propelled Reaper / Harvester (crop cutting machine): - General: 40% subsidy - SC/ST: 90% subsidy — saves enormous labour cost at harvest Thresher (for paddy, ragi, maize): - 50% subsidy — reduces post-harvest loss Sprayer (knapsack, power sprayer): - 25% to 50% subsidy Agro-processing units (paddy husker, groundnut decorticator, maize sheller): - General: 50% subsidy - SC/ST: 90% subsidy Tarpaulin (for drying produce): - General: 50% - SC/ST: 90%",
+    "word_count": 179,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "SUBSIDY RATES — KARNATAKA STATE (higher than central SMAM)",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0048",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: Step 7: Subsidy credited to your bank account within 30 to 60 days]\nKRISHI YANTRA DHARE (ಕೃಷಿ ಯಂತ್ರ ಧಾರೆ) — Equipment Hire Service: Cannot afford to buy? Rent equipment from Custom Hiring Centres (CHC). Karnataka operates CHCs at hobli level under Krishi Yantra Dhare. Hire rates (subsidised — farmer pays less than market): - Tractor + cultivator ploughing: Rs. 600 to Rs. 800 per hour - Paddy transplanter: Rs. 2,000 to Rs. 3,000 per acre - Combined harvester (paddy/ragi): Rs. 1,500 to Rs. 2,000 per acre - Power tiller: Rs. 400 to Rs. 600 per hour - Sprayer: Rs. 200 to Rs. 300 per hour FIND NEAREST CHC: Visit your RSK — they have a list of all CHCs in your hobli. APP: Some districts have a \"Krishi Mitra\" or \"CHC Farm Machinery\" app to book equipment online.",
+    "word_count": 125,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "Step 7: Subsidy credited to your bank account within 30 to 60 days",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0049",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: SUBSIDY ON SEEDS]\n- General farmers: 50% of seed cost - SC/ST farmers: 75% of seed cost SEEDS AVAILABLE THROUGH RSK — MAJOR CROPS IN HASSAN: PADDY: Fine varieties — Jyothi, IR-64, BPT-5204 (Sona Masuri type), MTU-1010 RAGI: GPU-66 (high-yielding, disease-resistant), ML-365, Indira Ragi-1 MAIZE: HQPM-1 (high quality protein maize), single-cross hybrids HORSEGRAM: Hassan's maidan farmers grow this — improved varieties available PULSES (tur, moong, cowpea): Certified varieties at RSK GROUNDNUT: JL-24, TAG-24 — improved varieties for Hassan soils TOMATO / VEGETABLES: Certified hybrid seeds at subsidy through RSK SUNFLOWER: KBSH-44 variety — good for Hassan maidan",
+    "word_count": 94,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "SUBSIDY ON SEEDS",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0050",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: SECTION 3: INPUT SUBSIDY — MICRONUTRIENTS, BIO-FERTILIZERS, PLANT PROTECTION]\nKarnataka distributes these agricultural inputs at subsidised rates through RSK: MICRONUTRIENTS (for soil deficiency correction — ESSENTIAL FOR HASSAN): - Zinc Sulphate: 50% subsidy — for zinc deficiency in paddy, ragi, maize - Borax: 50% subsidy — for boron deficiency in areca, coffee, vegetables - Ferrous Sulphate: 50% subsidy — for iron deficiency in sandy soils - Gypsum: 50% subsidy — for sulphur deficiency, also improves soil structure - Micronutrient mixture: 50% subsidy BIO-FERTILIZERS (for organic/integrated farming): - Rhizobium (for pulses): subsidised — increases nitrogen fixation - Azospirillum (for cereals): subsidised — saves nitrogen fertilizer cost - PSB (Phosphate Solubilising Bacteria): subsidised — makes soil phosphorus available - VAM (Vesicular Arbuscular Mycorrhiza): subsidised — improves root health Cost after subsidy: Rs. 30 to Rs. 50 per packet — farmer saves significant fertilizer cost BIO-PESTICIDES (for integrated pest management): - Trichoderma: For soil-borne diseases — Rs. 30 to Rs. 50 per kg after subsidy - Beauveria bassiana: For pest control — subsidised - Neem-based products: Widely distributed at RSK",
+    "word_count": 168,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "SECTION 3: INPUT SUBSIDY — MICRONUTRIENTS, BIO-FERTILIZERS, PLANT PROTECTION",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0051",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: SECTION 4: POLY HOUSE / NET HOUSE — PROTECTED CULTIVATION SUBSIDY]\nFor farmers growing high-value vegetables, flowers, or off-season crops: Poly house: 50% subsidy on construction cost — up to Rs. 500 per square metre subsidy Net house: 50% subsidy Shade net: 50% subsidy Poly house is ideal for: Off-season tomato, capsicum, cucumber, gerbera, rose, exotic vegetables",
+    "word_count": 46,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "SECTION 4: POLY HOUSE / NET HOUSE — PROTECTED CULTIVATION SUBSIDY",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0052",
+    "text": "[SCHEME: KA_Mechanisation]\n[SECTION: Contact: District Horticulture Office Hassan for poly house application]\nIMPORTANT NOTES: - Seed and input distribution is SEASONAL — visit RSK in April-May for Kharif and October-November for Rabi - Equipment lottery results are announced — keep your mobile number updated at RSK - SC/ST farmers: DO NOT miss the 90% equipment subsidy — this is exceptional and available only to you - Empanelled dealers list is updated annually — always buy from the list to qualify for subsidy - Do not buy equipment and ask for reimbursement without prior approval — will not be accepted RELATED SCHEMES: - Bhoochetana for free soil testing (to know which micronutrients you need before buying) - Raitha Siri for Rs. 10,000/hectare for ragi farmers (combine with subsidised ragi seeds) - PMKSY for drip irrigation system subsidy - KCC for loan to pay your share of equipment or infrastructure cost",
+    "word_count": 137,
+    "metadata": {
+      "scheme": "KA_Mechanisation",
+      "full_name": "Karnataka Farm Mechanisation + Seed and Input Subsidy",
+      "section": "Contact: District Horticulture Office Hassan for poly house application",
+      "type": "farm_equipment",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "tractor subsidy, 90 percent sc st, power tiller, seed subsidy, bio fertilizer, certified seeds, krishi yantra dhare, equipment hire",
+      "crops": "ragi, paddy, maize, groundnut, sunflower, pulses",
+      "infra": "tractor, power tiller, thresher, seed drill, sprayer, poly house",
+      "source_file": "ka_mechanisation_seeds_inputs.txt"
+    }
+  },
+  {
+    "id": "chunk_0053",
+    "text": "[SCHEME: Pashu_Bhagya]\n[SECTION: SCHEME NAME: Pashu Bhagya (ಪಶು ಭಾಗ್ಯ) — Livestock Development Scheme]\nTYPE: Livestock / Animal Husbandry Subsidy + Loan GOVERNMENT: Karnataka State Government DEPARTMENT: Department of Animal Husbandry and Veterinary Services, Government of Karnataka APPLICABLE IN: All districts of Karnataka APPLY AT: District/Taluk Veterinary Hospital or Animal Husbandry Department office WEBSITE: ahvs.karnataka.gov.in HELPLINE: Department of Animal Husbandry and Veterinary Services, Karnataka OVERVIEW: Pashu Bhagya helps farmers start or expand livestock units — dairy cows/buffaloes, sheep, goats, pigs, or poultry. The government provides a back-ended subsidy on bank loans — meaning the bank gives the loan, farmer starts the unit, and then the government pays the subsidy directly to the bank, reducing the farmer's outstanding loan amount. This is one of Karnataka's most important income diversification schemes for farmers. BENEFIT:",
+    "word_count": 118,
+    "metadata": {
+      "scheme": "Pashu_Bhagya",
+      "full_name": "Pashu Bhagya — Karnataka Livestock Development Scheme",
+      "section": "SCHEME NAME: Pashu Bhagya (ಪಶು ಭಾಗ್ಯ) — Livestock Development Scheme",
+      "type": "livestock",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "dairy, cow, buffalo, sheep, goat, poultry, animal husbandry, kmf, milk, livestock loan, pashu bhagya",
+      "crops": "",
+      "infra": "dairy unit, poultry unit, sheep unit, goat unit",
+      "source_file": "ka_pashu_bhagya_livestock.txt"
+    }
+  },
+  {
+    "id": "chunk_0054",
+    "text": "[SCHEME: Pashu_Bhagya]\n[SECTION: SUBSIDY STRUCTURE]\n- SC/ST farmers: 50% subsidy on the loan amount (revised from 33% — higher priority) - General / Small and Marginal Farmers: 25% subsidy on loan amount - Maximum loan: Rs. 1,20,000 from commercial banks - Subsidy is back-ended (paid after you establish the unit successfully) - Zero-interest short-term loan up to Rs. 50,000 through cooperative banks for cattle feed/maintenance SPECIFIC SUBSIDIES BY UNIT: Dairy cattle unit (2 cows or buffaloes): - SC/ST: 50% subsidy - General SF/MF: 25% subsidy - Loan amount: Rs. 1,20,000 for 2 cross-bred cows Sheep/goat unit (100 sheep or goats + 4 bucks/rams): - Subsidy: Rs. 5,25,000 (for 100 + 4 unit) - Significant subsidy for livestock farmers Poultry unit: - 500 broiler poultry unit: Rs. 85,000 subsidy - 500 + 250 egg (layer) poultry unit: Rs. 1,09,000 subsidy Pig unit: Similar structure — bank loan with subsidy ADDITIONAL BENEFITS: - Insurance subsidy for Milk Producers' Cooperative Society members (up to 5 cattle) - Zero-interest crop-style loan up to Rs. 50,000 for cattle feed through cooperative banks - Kurigahi Suraksha: Rs. 5,000 ex-gratia if your sheep dies ELIGIBILITY: - Karnataka farmers and rural entrepreneurs - Small and marginal farmers (land less than 2 hectares / 5 acres) get priority - SC/ST farmers get higher subsidy (50%) - Women farmers get priority - Must have basic infrastructure for the livestock unit (shelter/shed) - Should be a member of or willing to join the local milk producers cooperative (for dairy) - No income restriction specified for basic eligibility REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land records / RTC / Pahani (for landowners) OR residence proof (for landless) 3. Bank passbook (from the commercial bank where loan will be taken) 4. Two passport size photographs 5. Caste certificate (for SC/ST — to get 50% subsidy) 6. Income certificate (may be asked in some cases) 7. Site plan or photograph of proposed livestock shed/unit 8. Dairy unit: Membership card of local Milk Producers Cooperative Society (or willingness to join) 9. Veterinary officer recommendation or certificate (that the proposed animals are healthy)",
+    "word_count": 342,
+    "metadata": {
+      "scheme": "Pashu_Bhagya",
+      "full_name": "Pashu Bhagya — Karnataka Livestock Development Scheme",
+      "section": "SUBSIDY STRUCTURE",
+      "type": "livestock",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "dairy, cow, buffalo, sheep, goat, poultry, animal husbandry, kmf, milk, livestock loan, pashu bhagya",
+      "crops": "",
+      "infra": "dairy unit, poultry unit, sheep unit, goat unit",
+      "source_file": "ka_pashu_bhagya_livestock.txt"
+    }
+  },
+  {
+    "id": "chunk_0055",
+    "text": "[SCHEME: Pashu_Bhagya]\n[SECTION: Step 3: Apply for Bank Loan]\nTake the project report to your nearest commercial bank or cooperative bank. Apply for the loan under Pashu Bhagya — bank knows this scheme. Loan amount up to Rs. 1,20,000 for small units.",
+    "word_count": 33,
+    "metadata": {
+      "scheme": "Pashu_Bhagya",
+      "full_name": "Pashu Bhagya — Karnataka Livestock Development Scheme",
+      "section": "Step 3: Apply for Bank Loan",
+      "type": "livestock",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "dairy, cow, buffalo, sheep, goat, poultry, animal husbandry, kmf, milk, livestock loan, pashu bhagya",
+      "crops": "",
+      "infra": "dairy unit, poultry unit, sheep unit, goat unit",
+      "source_file": "ka_pashu_bhagya_livestock.txt"
+    }
+  },
+  {
+    "id": "chunk_0056",
+    "text": "[SCHEME: Pashu_Bhagya]\n[SECTION: Step 7: Subsidy Released]\nGovernment releases the subsidy amount (25% or 50%) directly to the bank — reducing your outstanding loan amount. If loan was Rs. 1,20,000 and your subsidy is 50%, bank receives Rs. 60,000 from government and your loan balance becomes Rs. 60,000. DAIRY FARMING SUPPORT — KARNATAKA MILK FEDERATION (KMF): KMF (Nandini) is Karnataka's largest milk cooperative. Hassan falls under Hassan Mahanagara Palike Milk Union or regional union. WHAT KMF PROVIDES: - Milk collection at your doorstep (village-level collection through Dairy Cooperative Society) - Guaranteed price for milk every 10 days paid to your bank - Subsidised cattle feed (Nandini cattle feed) through cooperative - Veterinary services and AI (Artificial Insemination) — free or at low cost - Free vaccination of cattle To join KMF milk supply: Join your local Dairy Cooperative Society. Milk is collected twice daily. Payment every 10 days directly to bank.",
+    "word_count": 144,
+    "metadata": {
+      "scheme": "Pashu_Bhagya",
+      "full_name": "Pashu Bhagya — Karnataka Livestock Development Scheme",
+      "section": "Step 7: Subsidy Released",
+      "type": "livestock",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "dairy, cow, buffalo, sheep, goat, poultry, animal husbandry, kmf, milk, livestock loan, pashu bhagya",
+      "crops": "",
+      "infra": "dairy unit, poultry unit, sheep unit, goat unit",
+      "source_file": "ka_pashu_bhagya_livestock.txt"
+    }
+  },
+  {
+    "id": "chunk_0057",
+    "text": "[SCHEME: Pashu_Bhagya]\n[SECTION: Contact: Hassan District Cooperative Milk Producers' Society or nearest KMF collection centre.]\nCROSS-BRED CATTLE FOR HASSAN DISTRICT: Best dairy breeds for Hassan climate: - HF (Holstein Friesian) cross: 15 to 20 litres milk per day, needs good care - Jersey cross: 10 to 15 litres per day, more heat tolerant, better for Hassan conditions - Malnad Gidda (local breed): Very hardy, 3 to 5 litres only but extremely disease resistant — good for malnad taluks Government-run Cattle Breeding Centres provide good quality cross-bred heifers at subsidised prices. Contact District Animal Husbandry office Hassan. SHEEP AND GOAT FARMING IN HASSAN: Hassan district has significant sheep farming. KMF also runs sheep breeding programs. Karnataka Sheep and Wool Development Corporation (KSWDC): - Provides improved breed male animals (bucks, rams) for farmers - Wool purchase and marketing support - Veterinary support for sheep farmers IMPORTANT NOTES: - Loan must be repaid — subsidy reduces the principal but remaining amount must be paid on schedule - Animals must be insured — government subsidises insurance premium for cooperative members - Maintain vaccination records — free vaccination camps are organised periodically - Join milk cooperative immediately after getting dairy cattle — guaranteed milk price is the most valuable benefit - For sheep/goat — connect with KSWDC for breed improvement and marketing support RELATED SCHEMES: - KCC (Kisan Credit Card): Can include livestock loan under KCC limit for allied activities - PMFBY: Some states cover livestock under modified insurance — check current status - Krishi Bhagya: Farm pond water can be used for livestock watering - PM-KISAN: Income support for farmer families who also do dairy",
+    "word_count": 256,
+    "metadata": {
+      "scheme": "Pashu_Bhagya",
+      "full_name": "Pashu Bhagya — Karnataka Livestock Development Scheme",
+      "section": "Contact: Hassan District Cooperative Milk Producers' Society or nearest KMF collection centre.",
+      "type": "livestock",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "dairy, cow, buffalo, sheep, goat, poultry, animal husbandry, kmf, milk, livestock loan, pashu bhagya",
+      "crops": "",
+      "infra": "dairy unit, poultry unit, sheep unit, goat unit",
+      "source_file": "ka_pashu_bhagya_livestock.txt"
+    }
+  },
+  {
+    "id": "chunk_0058",
+    "text": "[SCHEME: Raitha_Siri]\n[SECTION: SCHEME NAME: Raitha Siri (ರೈತ ಸಿರಿ) — Minor Millet Promotion Scheme]\nTYPE: Direct Cash Incentive for Millet Farmers (DBT) GOVERNMENT: Karnataka State Government DEPARTMENT: Department of Agriculture, Government of Karnataka APPLICABLE IN: All districts of Karnataka APPLY AT: Raitha Samparka Kendra (RSK) in your hobli HELPLINE: 155333 OVERVIEW: Raitha Siri directly pays Karnataka millet farmers Rs. 10,000 per hectare as cash incentive deposited into their bank account through DBT (Direct Benefit Transfer). This is SEPARATE from PM-KISAN and is specifically to encourage farmers to continue growing millets — nutritious, drought-tolerant crops that are being abandoned for paddy or maize. Karnataka grows the most ragi (finger millet) in India and this scheme protects that. BENEFIT: - Rs. 10,000 per hectare paid directly to farmer's bank account - Rs. 4,047 per acre approximately - No upper limit specified — farmer with 3 hectares of ragi gets Rs. 30,000 - This is a GRANT — no repayment ever required - Paid EVERY SEASON you grow the eligible millet crop CROPS COVERED: 1. Ragi / Finger Millet (ರಾಗಿ) — MOST IMPORTANT for Hassan district 2. Foxtail Millet / Navane (ನವಣೆ) 3. Kodo Millet / Haraka (ಹಾರಕ) 4. Proso Millet / Baragu (ಬರಗು) 5. Browntop Millet / Korale (ಕೊರಲೆ) 6. Little Millet / Same (ಸಾಮೆ) 7. Barnyard Millet / Oodalu (ಊದಲು) NOTE: Ragi is by far the most grown of these crops in Hassan. If you grow ragi, you qualify. Additional crops (check current year): Some years Karnataka also extends Raitha Siri to arecanut and coconut farmers — verify at your local RSK for current season rules. ELIGIBILITY: - Must be a Karnataka farmer with land in Karnataka - Must have actually SOWN the eligible millet crop in the current season - Land must be in your name — RTC/Pahani must show you as cultivator - No minimum land area restriction - No maximum income restriction - Both landowner and registered tenant farmers eligible - Farmer must be registered in the agriculture department's farmer database (Bhoomi/agriculture portal) REQUIRED DOCUMENTS: 1. Aadhaar Card (mandatory — DBT linked to Aadhaar) 2. RTC / Pahani showing you as cultivator and crop as ragi/millet 3. Bank passbook (Aadhaar-linked account — same account as PM-KISAN if possible) 4. Mobile number (linked to Aadhaar for OTP) 5. Self-declaration of sowing (a simple form saying \"I have sown X area of ragi in survey number Y\") 6. Sowing certificate (Agriculture Assistant at RSK issues this after field verification)",
+    "word_count": 395,
+    "metadata": {
+      "scheme": "Raitha_Siri",
+      "full_name": "Raitha Siri — Minor Millet Promotion Scheme",
+      "section": "SCHEME NAME: Raitha Siri (ರೈತ ಸಿರಿ) — Minor Millet Promotion Scheme",
+      "type": "income_support",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "raitha siri, millet, ragi, 10000 per hectare, cash incentive, dbt, navane, haraka, finger millet",
+      "crops": "ragi, foxtail millet, kodo millet, proso millet, browntop millet, little millet, barnyard millet",
+      "infra": "",
+      "source_file": "ka_raitha_siri_millet.txt"
+    }
+  },
+  {
+    "id": "chunk_0059",
+    "text": "[SCHEME: Raitha_Siri]\n[SECTION: Step 6: Approval and DBT transfer]\nState agriculture department verifies data and transfers Rs. 10,000 per hectare to your Aadhaar-linked bank account. Typical timeline: 60 to 90 days after verification WHEN TO APPLY: Ragi (Kharif season in Hassan): Sowing typically June-July. Apply at RSK in July-August. Do NOT wait until harvest — apply in the sowing season itself. GETTING YOUR MONEY: Check if money arrived: Visit your bank or check passbook. Money appears as \"DBT Agriculture\" or \"Raitha Siri\" in the bank statement. If not received within 90 days: Visit RSK with your application receipt. AA can check status in the system. Common issues: - Aadhaar not linked to bank account → visit bank to link - Land records mismatch (name spelling different) → visit Nadakacheri for correction - Crop verification pending → follow up with AA",
+    "word_count": 131,
+    "metadata": {
+      "scheme": "Raitha_Siri",
+      "full_name": "Raitha Siri — Minor Millet Promotion Scheme",
+      "section": "Step 6: Approval and DBT transfer",
+      "type": "income_support",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "raitha siri, millet, ragi, 10000 per hectare, cash incentive, dbt, navane, haraka, finger millet",
+      "crops": "ragi, foxtail millet, kodo millet, proso millet, browntop millet, little millet, barnyard millet",
+      "infra": "",
+      "source_file": "ka_raitha_siri_millet.txt"
+    }
+  },
+  {
+    "id": "chunk_0060",
+    "text": "[SCHEME: Raitha_Siri]\n[SECTION: COMBINE WITH THESE FOR RAGI FARMERS IN HASSAN]\n1. Raitha Siri: Rs. 10,000/hectare cash incentive ← apply this 2. PM-KISAN: Rs. 6,000/year income support ← separate, apply at pmkisan.gov.in 3. PMFBY crop insurance: crop insurance for ragi at 2% premium ← apply at bank before kharif deadline 4. NFSM Nutri-Cereals: subsidised certified ragi seeds (GPU-66, ML-365 varieties) ← get from RSK 5. Krishi Bhagya: farm pond for protective irrigation of ragi in October ← massive yield boost 6. Bhoochetana: free soil testing + subsidised zinc/boron for ragi yield improvement A ragi farmer in Hassan who combines ALL these can go from Rs. 10,000 income to Rs. 40,000+ income per acre per season. RAGI IN HASSAN DISTRICT: Ragi (finger millet) is the most important food and income crop in Hassan's maidan belt. Taluks: Holenarasipur, Arakalagudu, Channarayapatna, Arkalgud, parts of Hassan taluk Area under ragi in Hassan: approximately 40,000 to 50,000 hectares Popular improved varieties: GPU-66 (high yielding, disease resistant), ML-365, Indira Ragi-1 Market: Hassan APMC, Holenarasipur APMC IMPORTANT NOTES: - Apply in the same season you sow — do not miss the window - If you have more than 1 hectare, mention all of it — you get Rs. 10,000 per hectare - Tenant farmers: you must show the lease agreement to register - Crop must actually be in the field when AA comes for inspection — do not give false area - There is NO application fee — it is free RELATED SCHEMES: - PM-KISAN for Rs. 6,000 per year (all farmers, not just millet) - PMFBY for crop insurance on ragi - Bhoochetana for soil health and yield improvement - NFSM Nutri-Cereals for certified seed subsidy - Krishi Bhagya for farm pond (protective irrigation for ragi)",
+    "word_count": 279,
+    "metadata": {
+      "scheme": "Raitha_Siri",
+      "full_name": "Raitha Siri — Minor Millet Promotion Scheme",
+      "section": "COMBINE WITH THESE FOR RAGI FARMERS IN HASSAN",
+      "type": "income_support",
+      "state": "karnataka",
+      "govt": "state",
+      "tags": "raitha siri, millet, ragi, 10000 per hectare, cash incentive, dbt, navane, haraka, finger millet",
+      "crops": "ragi, foxtail millet, kodo millet, proso millet, browntop millet, little millet, barnyard millet",
+      "infra": "",
+      "source_file": "ka_raitha_siri_millet.txt"
+    }
+  },
+  {
+    "id": "chunk_0061",
+    "text": "[SCHEME: KCC]\n[SECTION: SCHEME NAME: KCC (Kisan Credit Card)]\nTYPE: Agricultural Loan / Credit Facility GOVERNMENT: Central Government (implemented through banks) MINISTRY: Ministry of Agriculture and Farmers Welfare / RBI / NABARD WEBSITE: https://www.nabard.org/content1.aspx?id=572 HELPLINE: Contact your nearest bank branch OVERVIEW: Kisan Credit Card (KCC) is a special credit card and loan facility for farmers. It provides short-term credit for crop cultivation, maintenance of farm assets, post-harvest expenses, and allied activities like animal husbandry and fisheries. The interest rate is subsidised by the government — farmers pay only 4% interest per year (after government subsidy). KCC is available through commercial banks, cooperative banks, and regional rural banks across India. BENEFIT: - Revolving credit limit — borrow and repay as needed throughout the crop season - Interest rate: 7% per year officially, but government gives 3% interest subvention, so farmer effectively pays only 4% per year - Additional 3% interest subvention for prompt repayment — making it effectively 4% for timely payers - Credit limit based on cropping pattern, area, and scale of finance - Limit reviewed every 3 years and revised based on farmer's track record CREDIT LIMIT CALCULATION: - Short-term loan for crop cultivation (based on area × scale of finance per acre for your crop) - Add: 10% for post-harvest / household consumption expenses - Add: 20% for maintenance of farm assets and allied activities - Typical limits range from Rs. 50,000 to Rs. 3 lakh for small and marginal farmers - Larger farms: limit can go up to Rs. 50 lakh or more WHAT KCC LOAN CAN BE USED FOR: - Buying seeds, fertilizers, pesticides, and other inputs - Labour charges for crop operations - Land preparation and irrigation expenses - Post-harvest expenses — storage, transport, marketing - Family consumption needs during crop season - Purchasing farm equipment and tools (small items) - Allied activities: dairy, poultry, fisheries (separate limit) ELIGIBILITY: Who can apply: - Individual farmers — owner cultivators - Tenant farmers, sharecroppers, and oral lessees - Self Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers - Farmers engaged in allied activities (animal husbandry, fisheries) There is NO minimum land requirement for KCC. Even farmers with very small land holdings (less than 1 acre) can apply. Who may face difficulty: - Farmers with existing loan defaults at any bank - Farmers without land documents (but tenant farmers can still apply with a landlord certificate) REQUIRED DOCUMENTS: 1. Aadhaar Card 2. PAN Card (required for loans above Rs. 50,000 at many banks) 3. Land ownership document — Khatian / 7/12 extract / ROR / Patta 4. For tenant farmers: tenancy agreement or landlord no-objection letter 5. Two passport size photographs 6. Bank account details (can open new account at time of application) 7. Caste certificate (for SC/ST farmers — for priority processing) 8. Income certificate or self-declaration (some banks ask) 9. Crop details: crop name, area to be cultivated, expected yield",
+    "word_count": 477,
+    "metadata": {
+      "scheme": "KCC",
+      "full_name": "Kisan Credit Card",
+      "section": "SCHEME NAME: KCC (Kisan Credit Card)",
+      "type": "agricultural_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "loan, credit card, kcc, 4 percent interest, crop loan, working capital, input loan",
+      "crops": "",
+      "infra": "",
+      "source_file": "kcc_kisan_credit_card.txt"
+    }
+  },
+  {
+    "id": "chunk_0062",
+    "text": "[SCHEME: KCC]\n[SECTION: Step 2: Fill KCC Application Form]\nGet the KCC application form from the bank. Fill in: - Personal details (name, age, address, Aadhaar, PAN) - Land details (survey number, area, ownership type) - Crop details (crop name, season, area to be cultivated) - Loan requirement amount",
+    "word_count": 40,
+    "metadata": {
+      "scheme": "KCC",
+      "full_name": "Kisan Credit Card",
+      "section": "Step 2: Fill KCC Application Form",
+      "type": "agricultural_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "loan, credit card, kcc, 4 percent interest, crop loan, working capital, input loan",
+      "crops": "",
+      "infra": "",
+      "source_file": "kcc_kisan_credit_card.txt"
+    }
+  },
+  {
+    "id": "chunk_0063",
+    "text": "[SCHEME: KCC]\n[SECTION: Step 6: Use the Card]\nWithdraw cash or purchase inputs directly using KCC at bank ATMs, empanelled dealers, and input shops. REPAYMENT: - Short-term crop loans must be repaid within 12 months (one crop cycle) - Repay before taking the next season's withdrawal - Timely repayment gives additional 3% interest subvention (effectively reducing rate to 4%) - No prepayment penalty — repay as soon as you sell your crop PM KISAN + KCC SPECIAL DRIVE: All PM-KISAN beneficiaries are being given priority for KCC issuance. If you receive PM-KISAN instalments, go to your bank and ask them to link your KCC application to your PM-KISAN registration for faster processing. INTEREST RATE SUMMARY: - Normal rate: 7% per year - Government subvention: 3% (reduces to 4%) - Prompt repayment bonus: additional 3% subvention (reduces to 4% effectively, or no extra charge) - Compared to informal moneylender rates of 24% to 36% per year — KCC is far cheaper LOAN FOR ANIMAL HUSBANDRY AND FISHERIES: KCC now covers: - Dairy farmers: for buying fodder, veterinary expenses, feed - Poultry farmers: for buying chicks, feed, medicines - Fishermen: for buying nets, fuel, maintenance of boats Eligibility same as above. Additional documents: proof of animals owned or fisheries activity. IMPORTANT NOTES: - Apply at the bank where you have your savings account for faster processing - Do not take KCC from multiple banks for the same land — it is detected and leads to loan denial - Keep your KCC active by using it every season — inactive KCC accounts may be closed - Update your crop details every season with the bank RELATED SCHEMES: - PM-KISAN for Rs. 6000 per year income support - PMFBY for crop insurance — premium can be paid through KCC - PMKSY for irrigation subsidy — KCC can fund irrigation expenses",
+    "word_count": 298,
+    "metadata": {
+      "scheme": "KCC",
+      "full_name": "Kisan Credit Card",
+      "section": "Step 6: Use the Card",
+      "type": "agricultural_loan",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "loan, credit card, kcc, 4 percent interest, crop loan, working capital, input loan",
+      "crops": "",
+      "infra": "",
+      "source_file": "kcc_kisan_credit_card.txt"
+    }
+  },
+  {
+    "id": "chunk_0064",
+    "text": "[SCHEME: NHM]\n[SECTION: SCHEME NAME: NHM (National Horticulture Mission) / Mission for Integrated Development of Horticulture (MIDH)]\nTYPE: Horticulture Development Subsidy GOVERNMENT: Central Government + State Government (60:40 funding) MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://nhm.nic.in HELPLINE: District Horticulture Officer / State Horticulture Department OVERVIEW: NHM (now part of MIDH — Mission for Integrated Development of Horticulture) provides subsidies to farmers growing fruits, vegetables, flowers, spices, and plantation crops. It covers establishment of orchards, purchase of planting material, protected cultivation (poly houses/net houses), post-harvest infrastructure, and market linkage. It is ideal for farmers transitioning to or expanding horticulture crops. BENEFIT: ORCHARD ESTABLISHMENT (Fruit crops): - Mango, sapota, guava, amla, lime, lemon, cashew, coconut, areca nut, banana, papaya, grapes, pomegranate, strawberry, apple, etc. - Subsidy: 50% of cost for general farmers, 75% for SC/ST - Cost norms set by state horticulture department for each crop - Subsidy given in 3 instalments over 3 years (50% in Year 1, 25% in Year 2, 25% in Year 3) tied to survival of plants - Example: Mango orchard per hectare: cost Rs. 30,000 → Subsidy Rs. 15,000 for general farmer VEGETABLE CULTIVATION: - Tomato, onion, potato, brinjal, cabbage, cauliflower, beans, okra, cucumber, peas, etc. - Subsidy on quality seeds, transplants, mulching material - 50% of cost norms as subsidy FLOWERS: - Marigold, rose, gerbera, chrysanthemum, tuberose, jasmine, etc. - 50% subsidy on planting material and cultivation costs PROTECTED CULTIVATION (Poly House / Net House / Shade Net): - Poly house: Rs. 600 to Rs. 1000 per square meter - Subsidy: 50% of cost — significant subsidy for high-value crop growing - Net house and shade net: similar subsidy - Ideal for: Off-season vegetables, flowers, exotic crops TISSUE CULTURE PLANTS: - Banana, strawberry, potato seed (tissue culture varieties) - 50% subsidy on certified tissue culture planting material from recognised labs BEEKEEPING: - Purchase of bee boxes and bee colonies - Subsidy: 50% of cost up to Rs. 500 per colony (for up to 50 colonies) - Helps pollination and gives additional honey income POST-HARVEST INFRASTRUCTURE: - Pack houses (sorting and grading sheds): 50% subsidy up to Rs. 2 lakh - Refrigerated vans: 25% subsidy - Primary processing unit: 50% subsidy ELIGIBILITY: - All farmers growing or planning to grow horticulture crops - Minimum land area: 0.25 acres (some components require larger area) - Both landowners and tenant farmers (with lease agreement of minimum 7 years) - SC/ST farmers get higher subsidy - Women farmers get priority - Farmer should not have received subsidy for same component in last 5 years REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land ownership document (Khatian / 7/12 / ROR / Patta) 3. Bank passbook (for subsidy credit) 4. Two passport size photographs 5. Caste certificate (for SC/ST) 6. Crop plan or planting proposal (what crop, on how many acres, which variety) 7. For poly house: site plan and quotation from empanelled fabricator 8. Tenant agreement (for tenant farmers — minimum 7 years remaining)",
+    "word_count": 478,
+    "metadata": {
+      "scheme": "NHM",
+      "full_name": "National Horticulture Mission / MIDH",
+      "section": "SCHEME NAME: NHM (National Horticulture Mission) / Mission for Integrated Development of Horticulture (MIDH)",
+      "type": "horticulture",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "horticulture, fruits, vegetables, flowers, plantation, poly house, nursery, orchard",
+      "crops": "mango, banana, grapes, pomegranate, tomato, onion, potato, flowers, coconut, arecanut, pepper, cardamom",
+      "infra": "poly house, net house, shade net, pack house",
+      "source_file": "nhm_horticulture.txt"
+    }
+  },
+  {
+    "id": "chunk_0065",
+    "text": "[SCHEME: NHM]\n[SECTION: Subsidy credited to farmer's bank account in instalments (varies by component).]\nPLANTING MATERIAL SUBSIDY: Farmers can also get subsidised planting material (saplings, seeds) directly from: - Government nurseries (run by horticulture department) - Certified private nurseries empanelled under NHM In Karnataka: - Farmers can get mango, sapota, coconut, banana, and vegetable planting material from government nurseries at 50% to 75% subsidised price - Contact local Raitha Samparka Kendra or Horticulture Officer IMPORTANT NOTES: - Budget is limited — apply early (April to June for the coming kharif/year) - Annual targets are fixed for each crop and component - Poly house subsidies are in high demand — apply well in advance - Subsidy for orchards is spread over 3 years — farmer must maintain minimum plant survival (90% in Year 1, 75% in Year 2) to receive subsequent instalments - Photographs and geo-tagging of field may be required for verification CROPS COVERED IN KARNATAKA SPECIFICALLY: Fruits: Mango, Banana, Grapes, Pomegranate, Sapota, Guava, Papaya, Lime, Amla, Custard Apple, Strawberry Vegetables: Tomato, Onion, Potato, Brinjal, Capsicum, Beans, Cabbage, Cauliflower Flowers: Marigold, Jasmine, Rose, Gerbera, Chrysanthemum Plantation: Coconut, Areca nut, Coffee, Cardamom Spices: Turmeric, Ginger, Chilli, Pepper RELATED SCHEMES: - PMKSY for drip irrigation subsidy (essential companion to NHM for horticulture) - PM-KUSUM for solar pump to irrigate horticulture crops - PMFBY for crop insurance on notified horticulture crops - AIF (Agriculture Infrastructure Fund) for cold storage and pack houses at low interest loans",
+    "word_count": 229,
+    "metadata": {
+      "scheme": "NHM",
+      "full_name": "National Horticulture Mission / MIDH",
+      "section": "Subsidy credited to farmer's bank account in instalments (varies by component).",
+      "type": "horticulture",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "horticulture, fruits, vegetables, flowers, plantation, poly house, nursery, orchard",
+      "crops": "mango, banana, grapes, pomegranate, tomato, onion, potato, flowers, coconut, arecanut, pepper, cardamom",
+      "infra": "poly house, net house, shade net, pack house",
+      "source_file": "nhm_horticulture.txt"
+    }
+  },
+  {
+    "id": "chunk_0066",
+    "text": "[SCHEME: PKVY]\n[SECTION: SCHEME NAME: PKVY (Paramparagat Krishi Vikas Yojana) / Natural Farming Scheme]\nTYPE: Organic / Natural Farming Promotion and Subsidy GOVERNMENT: Central Government + State Government MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://pgsindia-ncof.gov.in HELPLINE: District Agriculture Officer OVERVIEW: PKVY promotes cluster-based organic farming. Farmers form groups of 50, adopt organic practices together, get certified collectively under PGS (Participatory Guarantee System), and receive financial support for organic inputs and certification. The goal is to produce chemical-free food and get premium prices for organic produce. BENEFIT: - Rs. 50,000 per hectare over 3 years as financial assistance - Year 1: Rs. 20,000 per hectare (for soil conversion, organic inputs, documentation) - Year 2: Rs. 15,000 per hectare (for inputs and in-conversion period) - Year 3: Rs. 15,000 per hectare (after organic certification granted) - PGS organic certification — a government-recognised organic certification - Training on organic practices, vermicomposting, natural pest management - Help with linking to organic markets and selling at premium prices WHAT THE MONEY IS USED FOR: - Purchase of organic inputs (bio-fertilizers, bio-pesticides, vermicompost) - Setting up vermicompost units on farm - Certification documentation - Soil and water testing - Training and capacity building - Exposure visits to successful organic farms ELIGIBILITY: - Any farmer interested in converting to 100% organic farming - Farmer must form or join a cluster of minimum 50 farmers (total 50 acres minimum) - Farmer must commit to: no use of chemical fertilizers, no synthetic pesticides, only organic inputs - Land must be in the farmer's name or lease (minimum 3 years) - Farmer must participate in PGS certification process (peer inspection and documentation) Individual farmers cannot apply alone — must be part of a cluster/group. REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land ownership document 3. Bank passbook 4. Commitment letter — written pledge to follow organic practices 5. Cluster formation documents (if forming new cluster — list of all 50 farmers) 6. Photographs of the farm",
+    "word_count": 313,
+    "metadata": {
+      "scheme": "PKVY",
+      "full_name": "Paramparagat Krishi Vikas Yojana",
+      "section": "SCHEME NAME: PKVY (Paramparagat Krishi Vikas Yojana) / Natural Farming Scheme",
+      "type": "organic_farming",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "organic farming, natural farming, pgs certification, vermicompost, chemical free, organic subsidy",
+      "crops": "",
+      "infra": "vermicompost unit",
+      "source_file": "pkvy_organic_farming.txt"
+    }
+  },
+  {
+    "id": "chunk_0067",
+    "text": "[SCHEME: PKVY]\n[SECTION: Step 7: Financial assistance released in 3 annual instalments]\nBHARAT NATURAL FARMING (BNF) — New Scheme: In 2023, government launched the National Mission on Natural Farming (NMNF) also called Bharat Natural Farming. This promotes zero-budget natural farming using local cow dung, cow urine, and local practices (no bought inputs). Separate registration and separate financial assistance. Contact district agriculture office for BNF application. IMPORTANT NOTES: - Organic certification takes 3 years — during this period produce is sold as \"in-conversion organic\" which may fetch lower premium - After 3 years, PGS certification allows selling as fully certified organic - The group commitment is critical — if some farmers use chemicals, the entire cluster loses certification - Premium price market linkage is not guaranteed — farmer must find buyers RELATED SCHEMES: - NHM for horticulture development — can be combined with organic farming - AIF for organic input production unit loan - PMFBY for crop insurance (organic crops can also be insured)",
+    "word_count": 151,
+    "metadata": {
+      "scheme": "PKVY",
+      "full_name": "Paramparagat Krishi Vikas Yojana",
+      "section": "Step 7: Financial assistance released in 3 annual instalments",
+      "type": "organic_farming",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "organic farming, natural farming, pgs certification, vermicompost, chemical free, organic subsidy",
+      "crops": "",
+      "infra": "vermicompost unit",
+      "source_file": "pkvy_organic_farming.txt"
+    }
+  },
+  {
+    "id": "chunk_0068",
+    "text": "[SCHEME: PM-KISAN]\n[SECTION: SCHEME NAME: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)]\nTYPE: Income Support / Direct Benefit Transfer GOVERNMENT: Central Government MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://pmkisan.gov.in HELPLINE: 155261 or 1800-115-526 (Toll Free) OVERVIEW: PM-KISAN is a central government scheme that provides direct income support of Rs. 6000 per year to all landholding farmer families across India. The money is transferred directly to the farmer's bank account in three equal instalments of Rs. 2000 each, every four months. The scheme started in February 2019 and is ongoing. BENEFIT: - Rs. 6000 per year paid in three instalments of Rs. 2000 each - Instalment 1: April to July - Instalment 2: August to November - Instalment 3: December to March - Money is transferred directly to the farmer's Aadhaar-linked bank account (Direct Benefit Transfer / DBT) - No interest, no repayment required — this is a grant, not a loan ELIGIBILITY: Who can apply: - All landholding farmer families in India who own cultivable land - Both small and marginal farmers as well as larger farmers are eligible - Farmer must be a citizen of India - Land must be in the farmer's name or jointly held with family Who CANNOT apply (exclusions): - Institutional landholders (trusts, companies owning land) - Farmers who are or were constitutional post holders (President, Vice President, Ministers, MPs, MLAs) - Current or retired government employees drawing monthly pension above Rs. 10,000 (except Multi Tasking Staff / Class IV / Group D employees) - Professionals like doctors, engineers, lawyers, chartered accountants, architects registered with professional bodies - People who paid income tax in the previous financial year - Retired pensioners with monthly pension above Rs. 10,000 REQUIRED DOCUMENTS: 1. Aadhaar Card (mandatory — account must be Aadhaar-linked) 2. Land ownership documents / Khatian / Patta / ROR (Record of Rights) 3. Bank account passbook or cancelled cheque (account must be linked to Aadhaar) 4. Mobile number linked to Aadhaar 5. Caste certificate (if applicable, for verification purposes)",
+    "word_count": 323,
+    "metadata": {
+      "scheme": "PM-KISAN",
+      "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "section": "SCHEME NAME: PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "type": "income_support",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "income support, 6000 per year, cash transfer, dbt, all farmers, samman nidhi",
+      "crops": "",
+      "infra": "",
+      "source_file": "pm_kisan.txt"
+    }
+  },
+  {
+    "id": "chunk_0069",
+    "text": "[SCHEME: PM-KISAN]\n[SECTION: HOW TO CHECK STATUS]\n- Go to https://pmkisan.gov.in → Farmers Corner → Beneficiary Status - Enter Aadhaar number or bank account number or mobile number - You can see if your name is registered and when the next instalment will come COMMON PROBLEMS AND SOLUTIONS: Problem: Instalment not received Solution: Check if your Aadhaar is linked to your bank account. Visit the bank with Aadhaar card to link it. Problem: Name not on beneficiary list Solution: Contact your local Patwari or visit the block agriculture office with land records Problem: Bank account rejected Solution: Ensure your bank account is active and linked to Aadhaar. Update IFSC code if bank has merged. IMPORTANT NOTES: - Registration is free — do not pay anyone to register you - Farmers with joint land ownership should register with the primary landholder's name - If you change your bank account, update it immediately on the portal to avoid missing instalments - Annual verification of records may be required — respond to any notices from agriculture department RELATED SCHEMES: - PMFBY (Pradhan Mantri Fasal Bima Yojana) for crop insurance - KCC (Kisan Credit Card) for short-term agricultural loans - Soil Health Card Scheme for soil testing and fertilizer guidance",
+    "word_count": 199,
+    "metadata": {
+      "scheme": "PM-KISAN",
+      "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "section": "HOW TO CHECK STATUS",
+      "type": "income_support",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "income support, 6000 per year, cash transfer, dbt, all farmers, samman nidhi",
+      "crops": "",
+      "infra": "",
+      "source_file": "pm_kisan.txt"
+    }
+  },
+  {
+    "id": "chunk_0070",
+    "text": "[SCHEME: PM-KUSUM]\n[SECTION: SCHEME NAME: PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan)]\nTYPE: Solar Energy / Solar Irrigation Pump Subsidy GOVERNMENT: Central Government + State Government MINISTRY: Ministry of New and Renewable Energy (MNRE) WEBSITE: https://pmkusum.mnre.gov.in HELPLINE: State Renewable Energy Development Authority (e.g., KREDL in Karnataka) OVERVIEW: PM-KUSUM helps farmers replace diesel-powered irrigation pumps with solar-powered pumps. Farmers get a huge subsidy — paying only 10% of the total cost of the solar pump system. The central government gives 30% subsidy, state government gives 30% subsidy, and the remaining 30% can be taken as a bank loan. This saves farmers from fuel costs and power bills for irrigation.",
+    "word_count": 96,
+    "metadata": {
+      "scheme": "PM-KUSUM",
+      "full_name": "Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan",
+      "section": "SCHEME NAME: PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan)",
+      "type": "solar_irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "solar pump, solar panel, irrigation pump, diesel pump replace, 10 percent farmer, free electricity",
+      "crops": "",
+      "infra": "solar pump, pump set, irrigation",
+      "source_file": "pm_kusum_solar_pump.txt"
+    }
+  },
+  {
+    "id": "chunk_0071",
+    "text": "[SCHEME: PM-KUSUM]\n[SECTION: COMPONENTS OF PM-KUSUM]\nCOMPONENT A: Setting up solar power plants (1 to 2 MW) on barren/fallow land - Farmers can lease their barren land to a solar developer - Farmer earns Rs. 15,000 to Rs. 20,000 per acre per year as land lease - No investment required from farmer COMPONENT B: Individual solar pump (standalone off-grid) — MOST POPULAR FOR INDIVIDUAL FARMERS - Old diesel pump replaced by solar pump of equivalent capacity - Subsidy structure (for pumps up to 7.5 HP): - Central subsidy: 30% of benchmark cost - State subsidy: 30% of benchmark cost - Farmer's share: 40% (of which 30% can be bank loan, farmer pays only 10%) - So effectively farmer pays only 10% out of pocket - Example: 5 HP solar pump benchmark cost = Rs. 3 lakh - Central subsidy: Rs. 90,000 - State subsidy: Rs. 90,000 - Bank loan: Rs. 90,000 (farmer takes this and repays over time) - Farmer pays only: Rs. 30,000 upfront (10%) COMPONENT C: Solarisation of grid-connected pump sets - For farmers already having electric pumps - Solar panels installed to run the existing pump and also export extra power to grid - Farmer earns income from selling extra electricity to DISCOM (electricity board) - Subsidy similar to Component B BENEFIT: - Eliminate diesel cost for irrigation — diesel pump running 8 hours per day costs Rs. 500 to Rs. 1000 per day - Free electricity for irrigation from solar panels (25 to 30 years lifespan) - Under Component B: farmer can sell excess electricity to DISCOM and earn additional income - No dependency on power grid for irrigation - Reduce carbon emissions FINANCIAL SAVING EXAMPLE: Before solar pump: Diesel expense = Rs. 50,000 to Rs. 80,000 per year for a 5 HP pump running 100 days After solar pump: Zero fuel cost. Loan EMI of Rs. 500 to Rs. 1000 per month if bank loan taken. Break-even in 2 to 3 years. Saving of Rs. 40,000 to Rs. 70,000 per year thereafter for 25+ years. ELIGIBILITY: For Component B (Individual Solar Pump): - Individual farmers who own or cultivate land with irrigation requirement - Farmer must have a water source (bore well, open well, canal, pond, river) to pump from — solar pump only runs the motor, it does not create water - Farmer must NOT have an agricultural electric connection for the same land (in most states) - Tenant farmers can apply with landlord consent letter (varies by state) - No minimum land area specified, but pump capacity is matched to land size Priority for: - Farmers in areas without grid electricity - Small and marginal farmers - SC/ST farmers - Women farmers For Component C (Grid-connected): - Farmer must have an existing agricultural electricity connection - Farmer must have land suitable for installing solar panels REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land ownership document (Khatian / 7/12 / ROR / Patta) 3. Bore well / open well registration certificate or borewell driller's certificate 4. Bank passbook (for loan sanction and subsidy credit) 5. PAN Card 6. Two passport size photographs 7. Mobile number 8. For Component B: Diesel pump details (capacity in HP) if replacing existing pump 9. Electricity bill (only for Component C, to show existing connection) 10. Landlord consent letter (if tenant farmer)",
+    "word_count": 546,
+    "metadata": {
+      "scheme": "PM-KUSUM",
+      "full_name": "Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan",
+      "section": "COMPONENTS OF PM-KUSUM",
+      "type": "solar_irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "solar pump, solar panel, irrigation pump, diesel pump replace, 10 percent farmer, free electricity",
+      "crops": "",
+      "infra": "solar pump, pump set, irrigation",
+      "source_file": "pm_kusum_solar_pump.txt"
+    }
+  },
+  {
+    "id": "chunk_0072",
+    "text": "[SCHEME: PM-KUSUM]\n[SECTION: Step 9: Training]\nFarmer trained on how to operate, clean panels, and basic maintenance. SOLAR PUMP CAPACITY GUIDE: - 2 HP pump: suitable for 1 to 2 acres, shallow water source (less than 25 feet depth) - 3 HP pump: suitable for 2 to 4 acres, medium depth (25 to 50 feet) - 5 HP pump: suitable for 4 to 6 acres, medium to deep bore well (50 to 150 feet) - 7.5 HP pump: suitable for 6 to 10 acres, deep bore wells (150 to 300 feet) IMPORTANT NOTES: - Annual target is limited — apply early in the financial year (April to June) - Do not buy solar pump on your own and then ask for subsidy — system must be from empanelled vendor - Solar panels come with 25-year performance warranty; motor pump warranty is 5 years - Vandalism and theft insurance is included - In case of cloudy weather or rain: most systems have a battery or grid backup option DIESEL PUMP SCRAPPING INCENTIVE: Some states offer additional incentive if you scrap your old diesel pump and show the scrapping certificate. Check with your state KUSUM office. RELATED SCHEMES: - PMKSY for drip/sprinkler irrigation infrastructure - PM-KISAN for Rs. 6000 income support - AIF (Agriculture Infrastructure Fund) for cold storage and warehouse loans",
+    "word_count": 214,
+    "metadata": {
+      "scheme": "PM-KUSUM",
+      "full_name": "Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan",
+      "section": "Step 9: Training",
+      "type": "solar_irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "solar pump, solar panel, irrigation pump, diesel pump replace, 10 percent farmer, free electricity",
+      "crops": "",
+      "infra": "solar pump, pump set, irrigation",
+      "source_file": "pm_kusum_solar_pump.txt"
+    }
+  },
+  {
+    "id": "chunk_0073",
+    "text": "[SCHEME: PMFBY]\n[SECTION: SCHEME NAME: PMFBY (Pradhan Mantri Fasal Bima Yojana)]\nTYPE: Crop Insurance GOVERNMENT: Central Government MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://pmfby.gov.in HELPLINE: 1800-200-7710 (Toll Free) OVERVIEW: PMFBY is the national crop insurance scheme that protects farmers from financial losses due to crop failure caused by natural calamities, pests, and diseases. The farmer pays a very small premium and the rest is subsidised by the central and state governments equally. If the crop fails, the farmer receives full compensation based on the insured amount. BENEFIT: - Full compensation for crop loss due to: drought, flood, cyclone, unseasonal rain, hailstorm, landslide, pest attack, disease outbreak - Coverage also for post-harvest losses (up to 14 days after harvest, for crops left in field to dry) - Coverage for prevented sowing/planting due to rainfall shortage - Claim amount is based on the insured sum for that crop in that district PREMIUM RATES (farmer pays only): - Kharif crops (summer crops like paddy, cotton, maize, groundnut): 2% of sum insured - Rabi crops (winter crops like wheat, gram, mustard, sunflower): 1.5% of sum insured - Annual commercial and horticulture crops: 5% of sum insured - Remaining premium is paid equally by central and state governments EXAMPLE: If sum insured for paddy in your district is Rs. 40,000 per hectare and you have 1 hectare: - You pay: 2% of Rs. 40,000 = Rs. 800 only - Government pays: remaining Rs. 4,000+ as subsidy - If crop fails 100%, you receive: Rs. 40,000 ELIGIBILITY: Who can apply: - All farmers growing notified crops in notified areas are eligible - Loanee farmers (those who have taken KCC or crop loan from bank) — insurance is compulsory for them and premium is deducted automatically - Non-loanee farmers can apply voluntarily - Tenant farmers and sharecroppers are also eligible — they must have an agreement or letter from the landowner Who CANNOT apply: - Farmers growing crops not notified under PMFBY in their district - Farmers who have already claimed for the same season from another insurance scheme for the same crop CROPS COVERED (commonly notified crops): Kharif: Paddy (Rice), Jowar, Bajra, Maize, Groundnut, Soybean, Cotton, Tur (Arhar), Moong, Urad, Sesame Rabi: Wheat, Gram (Chickpea), Mustard, Linseed, Sunflower, Barley Horticulture: Banana, Onion, Potato, Tomato, Chilli, Grapes, Mango, Papaya (varies by state and season) Note: Check with your district agriculture office for the exact list of notified crops in your area. REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Bank passbook or cancelled cheque (for receiving claim amount) 3. Land ownership document / Khatian / 7/12 extract / ROR 4. Sowing certificate / self-declaration of sowing (showing crop name and area sown) 5. For tenant farmers: tenancy agreement or letter from landowner 6. Mobile number (for SMS alerts about claim status)",
+    "word_count": 453,
+    "metadata": {
+      "scheme": "PMFBY",
+      "full_name": "Pradhan Mantri Fasal Bima Yojana",
+      "section": "SCHEME NAME: PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "type": "crop_insurance",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "crop insurance, fasal bima, natural disaster, premium, kharif, rabi, claim",
+      "crops": "paddy, ragi, maize, cotton, groundnut, sugarcane, tomato, onion, banana, wheat",
+      "infra": "",
+      "source_file": "pmfby_crop_insurance.txt"
+    }
+  },
+  {
+    "id": "chunk_0074",
+    "text": "[SCHEME: PMFBY]\n[SECTION: HOW TO APPLY]\nDeadline: Must apply before the cut-off date for that crop season (usually 2 weeks before sowing ends) - Kharif cut-off: usually July 31 - Rabi cut-off: usually December 31 Check exact dates with your district agriculture office every season. Option 1 — Through Bank (for loanee farmers): If you have a crop loan (KCC), your bank automatically deducts premium and enrolls you. Confirm with your bank that they have enrolled you and for which crop. Option 2 — Online Self-Registration:",
+    "word_count": 80,
+    "metadata": {
+      "scheme": "PMFBY",
+      "full_name": "Pradhan Mantri Fasal Bima Yojana",
+      "section": "HOW TO APPLY",
+      "type": "crop_insurance",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "crop insurance, fasal bima, natural disaster, premium, kharif, rabi, claim",
+      "crops": "paddy, ragi, maize, cotton, groundnut, sugarcane, tomato, onion, banana, wheat",
+      "infra": "",
+      "source_file": "pmfby_crop_insurance.txt"
+    }
+  },
+  {
+    "id": "chunk_0075",
+    "text": "[SCHEME: PMFBY]\n[SECTION: Step 5: Take photos of damaged crop on your mobile with date]\nFor large-scale losses (flood, drought): - Government does a joint survey (crop cutting experiment) and declares loss percentage - Claim is automatically processed based on area-level survey — no individual claim filing needed For localised losses (hailstorm, landslide, pest attack): - Individual application required within 72 hours - Insurance company sends surveyor to assess damage CLAIM PAYMENT: - Claims are paid directly to farmer's bank account within 2 months of survey completion - You can track claim status at https://pmfby.gov.in using your policy number IMPORTANT NOTES: - Do not miss the cut-off date — late applications are not accepted - For loanee farmers: confirm with your bank each season that the correct crop is registered - Keep photos and records of your sown crop — useful if you need to prove crop failure - Tenant farmers must get a signed letter from the landowner before applying RELATED SCHEMES: - PM-KISAN for direct income support of Rs. 6000 per year - PMKSY for irrigation infrastructure and water conservation - Soil Health Card for soil testing guidance",
+    "word_count": 175,
+    "metadata": {
+      "scheme": "PMFBY",
+      "full_name": "Pradhan Mantri Fasal Bima Yojana",
+      "section": "Step 5: Take photos of damaged crop on your mobile with date",
+      "type": "crop_insurance",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "crop insurance, fasal bima, natural disaster, premium, kharif, rabi, claim",
+      "crops": "paddy, ragi, maize, cotton, groundnut, sugarcane, tomato, onion, banana, wheat",
+      "infra": "",
+      "source_file": "pmfby_crop_insurance.txt"
+    }
+  },
+  {
+    "id": "chunk_0076",
+    "text": "[SCHEME: PMKSY]\n[SECTION: SCHEME NAME: PMKSY (Pradhan Mantri Krishi Sinchayee Yojana)]\nTYPE: Irrigation Subsidy / Water Infrastructure GOVERNMENT: Central Government + State Government (joint funding) MINISTRY: Ministry of Jal Shakti and Ministry of Agriculture and Farmers Welfare WEBSITE: https://pmksy.gov.in HELPLINE: Contact district agriculture office or horticulture office OVERVIEW: PMKSY is the flagship irrigation scheme of India with the motto \"Har Khet Ko Pani, More Crop Per Drop\" (Water to every field, More crop per drop). It covers multiple types of irrigation infrastructure including drip irrigation, sprinkler irrigation, farm ponds, and water conservation structures. Farmers get 55% to 75% subsidy on the cost of micro-irrigation systems. The scheme is implemented jointly by central and state governments.",
+    "word_count": 104,
+    "metadata": {
+      "scheme": "PMKSY",
+      "full_name": "Pradhan Mantri Krishi Sinchayee Yojana",
+      "section": "SCHEME NAME: PMKSY (Pradhan Mantri Krishi Sinchayee Yojana)",
+      "type": "irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "drip irrigation, sprinkler, micro irrigation, water conservation, farm pond, har khet ko pani",
+      "crops": "",
+      "infra": "drip irrigation, sprinkler, farm pond, water storage, bore well",
+      "source_file": "pmksy_irrigation.txt"
+    }
+  },
+  {
+    "id": "chunk_0077",
+    "text": "[SCHEME: PMKSY]\n[SECTION: COMPONENTS AND BENEFITS]\nCOMPONENT 1: Per Drop More Crop (Micro-Irrigation Subsidy) This is the most popular component — subsidy on drip and sprinkler irrigation systems. DRIP IRRIGATION (Trickle Irrigation): - Water is delivered directly to plant roots through pipes and drippers - Reduces water use by 40 to 50% compared to flood irrigation - Subsidy: 55% of cost for general farmers, 75% of cost for SC/ST farmers and small/marginal farmers - Example: If a drip system costs Rs. 1 lakh for 1 acre, general farmer pays Rs. 45,000, SC/ST farmer pays Rs. 25,000 SPRINKLER IRRIGATION: - Water sprayed over crops like rainfall through rotating sprinkler heads - Good for crops like wheat, groundnut, vegetables - Subsidy: 55% for general farmers, 75% for SC/ST and small/marginal farmers COMPONENT 2: Watershed Development - Bunding and terracing of farmland to prevent soil erosion - Check dams and percolation tanks - Subsidy available through district watershed development office COMPONENT 3: Har Khet Ko Pani (Water to Every Field) - Groundwater development (bore wells for areas with sufficient groundwater) - Lift irrigation schemes - Subsidy available through state implementing agency COMPONENT 4: AIBP (Accelerated Irrigation Benefits Programme) - Completion of large and medium irrigation projects - Benefits farmers in command areas of projects ELIGIBILITY: For Micro-Irrigation (Drip and Sprinkler): - All farmers who own or cultivate land — landowners, tenants, leaseholders - Both individual farmers and groups of farmers (SHGs, FPOs) can apply - Minimum land area: 0.5 acres (some states allow smaller plots) - No maximum land limit, but subsidy is limited per hectare per farmer - Farmer must not have received the same subsidy in the last 5 years for the same land Priority given to: - Small and marginal farmers (land less than 2 hectares / 5 acres) - SC/ST farmers (also get higher subsidy percentage) - Women farmers - Farmers in water-stressed districts For Farm Pond / Water Storage: - Farmers who own land - Land must be suitable for digging a pond (soil type and topography checked) - Pond should be used for irrigation and not for fish farming under this scheme REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land ownership document — Khatian / 7/12 extract / ROR / Patta 3. For tenant farmers: tenancy agreement (minimum 7 years remaining) 4. Bank passbook (for subsidy credit) 5. Two passport size photographs 6. Geo-tagged photograph of the farm/field (some states require this) 7. Quotation from approved/empanelled drip system vendor (for drip/sprinkler) 8. Caste certificate (for SC/ST — for higher subsidy) 9. Land area certificate (if not clear from land records)",
+    "word_count": 426,
+    "metadata": {
+      "scheme": "PMKSY",
+      "full_name": "Pradhan Mantri Krishi Sinchayee Yojana",
+      "section": "COMPONENTS AND BENEFITS",
+      "type": "irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "drip irrigation, sprinkler, micro irrigation, water conservation, farm pond, har khet ko pani",
+      "crops": "",
+      "infra": "drip irrigation, sprinkler, farm pond, water storage, bore well",
+      "source_file": "pmksy_irrigation.txt"
+    }
+  },
+  {
+    "id": "chunk_0078",
+    "text": "[SCHEME: PMKSY]\n[SECTION: Step 1: Register on State Portal]\nMost states have their own PMKSY portal. In Karnataka: register on the Karnataka Horticulture Department portal or PMKSY portal. In Maharashtra: MahaDrip portal. Contact your district horticulture officer for the correct portal.",
+    "word_count": 32,
+    "metadata": {
+      "scheme": "PMKSY",
+      "full_name": "Pradhan Mantri Krishi Sinchayee Yojana",
+      "section": "Step 1: Register on State Portal",
+      "type": "irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "drip irrigation, sprinkler, micro irrigation, water conservation, farm pond, har khet ko pani",
+      "crops": "",
+      "infra": "drip irrigation, sprinkler, farm pond, water storage, bore well",
+      "source_file": "pmksy_irrigation.txt"
+    }
+  },
+  {
+    "id": "chunk_0079",
+    "text": "[SCHEME: PMKSY]\n[SECTION: Step 5: Subsidy amount credited to farmer's bank account]\nFarm Pond Subsidy: - General: 50% of cost (up to a maximum amount fixed by state) - SC/ST and small farmers: 75% of cost BORE WELL UNDER PMKSY: PMKSY does support groundwater development (bore wells) but this is implemented through state government agencies. In Karnataka, the Minor Irrigation Department handles bore well subsidies. Check with: - District Minor Irrigation Office - Zilla Panchayat Agriculture Committee - Karnataka Government's Rajiv Gandhi National Drinking Water Mission (for agriculture wells) Bore well subsidy in Karnataka (approximate): - SC/ST farmers: up to Rs. 1.5 lakh subsidy - General farmers: up to Rs. 1 lakh subsidy Amount depends on depth drilled and state budget allocation. DRIP IRRIGATION — WHAT IS SUBSIDISED: The subsidy covers the complete drip system including: - Lateral pipes (drip tubes) laid along crop rows - Main line and sub-main pipes - Filter unit (sand filter, disc filter) - Fertigation unit (for mixing fertilizers in water) - Drippers / emitters - Labour for installation NOT covered: civil construction, pump, borewell IMPORTANT NOTES: - Apply before the season deadline — allocations are limited each year - Do not install the system before getting approval — pre-installed systems are not eligible - Choose only empanelled vendors — non-empanelled vendor installations do not qualify - The system must remain in place and functional for at least 5 years from installation - If you sell the land within 5 years, the subsidy may be recovered CROPS BEST SUITED FOR DRIP IRRIGATION: Vegetables: tomato, chilli, brinjal, capsicum, cucumber, beans, cabbage, cauliflower Fruits: mango, banana, grapes, pomegranate, sapota, guava, papaya Flowers: marigold, rose, gerbera Plantation: coconut, areca nut, coffee, tea Spices: turmeric, ginger Field crops: sugarcane, cotton RELATED SCHEMES: - PM-KUSUM for solar pump to power your irrigation system - NHM (National Horticulture Mission) for horticulture development subsidy - PMFBY for crop insurance to protect your investment",
+    "word_count": 309,
+    "metadata": {
+      "scheme": "PMKSY",
+      "full_name": "Pradhan Mantri Krishi Sinchayee Yojana",
+      "section": "Step 5: Subsidy amount credited to farmer's bank account",
+      "type": "irrigation",
+      "state": "all_india",
+      "govt": "central_state",
+      "tags": "drip irrigation, sprinkler, micro irrigation, water conservation, farm pond, har khet ko pani",
+      "crops": "",
+      "infra": "drip irrigation, sprinkler, farm pond, water storage, bore well",
+      "source_file": "pmksy_irrigation.txt"
+    }
+  },
+  {
+    "id": "chunk_0080",
+    "text": "[SCHEME: SMAM]\n[SECTION: SCHEME NAME: SMAM (Sub-Mission on Agricultural Mechanisation)]\nTYPE: Farm Equipment / Machinery Subsidy GOVERNMENT: Central Government + State Government MINISTRY: Ministry of Agriculture and Farmers Welfare WEBSITE: https://agrimachinery.nic.in HELPLINE: Contact district agriculture office OVERVIEW: SMAM provides subsidy to farmers for purchasing tractors, power tillers, harvesting machines, seed drills, rotavators, sprayers, and other farm equipment. It also supports setting up Custom Hiring Centres (CHC) — shops where farmers can rent equipment by the hour or day. The scheme reduces drudgery, saves labour cost, and improves timeliness of farm operations. BENEFIT: INDIVIDUAL FARMER EQUIPMENT SUBSIDY:",
+    "word_count": 86,
+    "metadata": {
+      "scheme": "SMAM",
+      "full_name": "Sub-Mission on Agricultural Mechanisation",
+      "section": "SCHEME NAME: SMAM (Sub-Mission on Agricultural Mechanisation)",
+      "type": "farm_equipment",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "tractor, power tiller, harvester, rotavator, thresher, sprayer, machinery, equipment subsidy",
+      "crops": "",
+      "infra": "tractor, power tiller, harvester, rotavator, thresher",
+      "source_file": "smam_farm_equipment.txt"
+    }
+  },
+  {
+    "id": "chunk_0081",
+    "text": "[SCHEME: SMAM]\n[SECTION: Subsidy ranges from 25% to 50% of the cost of equipment depending on]\n- Type of equipment - Category of farmer (SC/ST get higher subsidy) - State Common equipment and approximate subsidy: Tractor (below 40 HP): 25% subsidy for general, 35% for SC/ST — up to Rs. 45,000 maximum Power Tiller (8 to 12 HP): 40% for general, 50% for SC/ST — up to Rs. 45,000 maximum Self-Propelled Reaper (crop harvester): 40% for general, 50% for SC/ST — up to Rs. 40,000 Rotavator: 40% for general, 50% for SC/ST — up to Rs. 30,000 Seed Drill / Zero Till Drill: 50% for general — up to Rs. 15,000 Sprayer (manually operated or power operated): 25% to 50% — varies CUSTOM HIRING CENTRE (CHC) SUBSIDY: - A group of farmers or entrepreneur can set up a CHC — a centre that rents out farm equipment - Subsidy: 40% of project cost up to Rs. 10 lakh subsidy per CHC - The CHC owner rents out tractors, harvesters, tillers, etc. to nearby farmers at affordable rates - This benefits farmers who cannot afford to buy their own equipment ELIGIBILITY: For Individual Equipment Subsidy: - All categories of farmers — small, marginal, large - SC/ST farmers get higher subsidy percentage - Women farmers get priority - Farmer must not have received subsidy for the same equipment in the last 5 to 7 years Priority order (in most states): 1. SC/ST farmers 2. Small and marginal farmers (less than 2 hectares) 3. Women farmers 4. General category farmers For CHC (Custom Hiring Centre): - Farmer groups, FPOs (Farmer Producer Organisations), cooperatives, entrepreneurs - Individual farmers with entrepreneurial interest - Must have suitable land/space for the centre - Ability to manage a small business NOT ELIGIBLE: - Government employees - Farmers who already have the same equipment with subsidy within last 5 years REQUIRED DOCUMENTS: 1. Aadhaar Card 2. Land ownership document (Khatian / 7/12 / ROR / Patta) 3. Bank passbook (subsidy credited here) 4. PAN Card (for purchases above Rs. 50,000) 5. Two passport size photographs 6. Caste certificate (for SC/ST farmers) 7. Quotation from authorised dealer of the equipment 8. Registration certificate of existing tractor (if applying for implements like rotavator that require tractor)",
+    "word_count": 359,
+    "metadata": {
+      "scheme": "SMAM",
+      "full_name": "Sub-Mission on Agricultural Mechanisation",
+      "section": "Subsidy ranges from 25% to 50% of the cost of equipment depending on",
+      "type": "farm_equipment",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "tractor, power tiller, harvester, rotavator, thresher, sprayer, machinery, equipment subsidy",
+      "crops": "",
+      "infra": "tractor, power tiller, harvester, rotavator, thresher",
+      "source_file": "smam_farm_equipment.txt"
+    }
+  },
+  {
+    "id": "chunk_0082",
+    "text": "[SCHEME: SMAM]\n[SECTION: Step 5: CHC registered on agrimachinery.nic.in portal for farmers to find it]\nKRISHI YANTRA DHARE (Karnataka State Scheme): In Karnataka, a similar scheme called \"Krishi Yantra Dhare\" operates under the state agriculture department. Under this scheme, farmers can: - Rent tractors, tillers, harvesters by the hour from CHCs - Apply at local Raitha Samparka Kendras - Rates: Tractor ploughing Rs. 600 to Rs. 800 per hour, Harvesting Rs. 1000 to Rs. 1500 per acre IMPORTANT NOTES: - Registration does not guarantee equipment — selection is by lottery where demand exceeds budget - Keep checking your registered mobile number for SMS notifications about selection - Do not purchase equipment before receiving selection letter — pre-purchased equipment is not eligible - Subsidy is given once per equipment type per 5 to 7 years - Equipment must be from empanelled manufacturer/dealer listed on agrimachinery.nic.in RELATED SCHEMES: - KCC (Kisan Credit Card) for loan to pay your share of equipment cost - PM-KISAN for income support to repay your loan EMIs - PMKSY for irrigation equipment (drip and sprinkler systems)",
+    "word_count": 164,
+    "metadata": {
+      "scheme": "SMAM",
+      "full_name": "Sub-Mission on Agricultural Mechanisation",
+      "section": "Step 5: CHC registered on agrimachinery.nic.in portal for farmers to find it",
+      "type": "farm_equipment",
+      "state": "all_india",
+      "govt": "central",
+      "tags": "tractor, power tiller, harvester, rotavator, thresher, sprayer, machinery, equipment subsidy",
+      "crops": "",
+      "infra": "tractor, power tiller, harvester, rotavator, thresher",
+      "source_file": "smam_farm_equipment.txt"
+    }
+  }
+]

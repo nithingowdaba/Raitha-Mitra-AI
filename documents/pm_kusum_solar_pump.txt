@@ -1,0 +1,148 @@
+SCHEME NAME: PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan)
+TYPE: Solar Energy / Solar Irrigation Pump Subsidy
+GOVERNMENT: Central Government + State Government
+MINISTRY: Ministry of New and Renewable Energy (MNRE)
+WEBSITE: https://pmkusum.mnre.gov.in
+HELPLINE: State Renewable Energy Development Authority (e.g., KREDL in Karnataka)
+
+---
+
+OVERVIEW:
+PM-KUSUM helps farmers replace diesel-powered irrigation pumps with solar-powered pumps. Farmers get a huge subsidy — paying only 10% of the total cost of the solar pump system. The central government gives 30% subsidy, state government gives 30% subsidy, and the remaining 30% can be taken as a bank loan. This saves farmers from fuel costs and power bills for irrigation.
+
+---
+
+COMPONENTS OF PM-KUSUM:
+
+COMPONENT A: Setting up solar power plants (1 to 2 MW) on barren/fallow land
+- Farmers can lease their barren land to a solar developer
+- Farmer earns Rs. 15,000 to Rs. 20,000 per acre per year as land lease
+- No investment required from farmer
+
+COMPONENT B: Individual solar pump (standalone off-grid) — MOST POPULAR FOR INDIVIDUAL FARMERS
+- Old diesel pump replaced by solar pump of equivalent capacity
+- Subsidy structure (for pumps up to 7.5 HP):
+  - Central subsidy: 30% of benchmark cost
+  - State subsidy: 30% of benchmark cost
+  - Farmer's share: 40% (of which 30% can be bank loan, farmer pays only 10%)
+  - So effectively farmer pays only 10% out of pocket
+- Example: 5 HP solar pump benchmark cost = Rs. 3 lakh
+  - Central subsidy: Rs. 90,000
+  - State subsidy: Rs. 90,000
+  - Bank loan: Rs. 90,000 (farmer takes this and repays over time)
+  - Farmer pays only: Rs. 30,000 upfront (10%)
+
+COMPONENT C: Solarisation of grid-connected pump sets
+- For farmers already having electric pumps
+- Solar panels installed to run the existing pump and also export extra power to grid
+- Farmer earns income from selling extra electricity to DISCOM (electricity board)
+- Subsidy similar to Component B
+
+---
+
+BENEFIT:
+- Eliminate diesel cost for irrigation — diesel pump running 8 hours per day costs Rs. 500 to Rs. 1000 per day
+- Free electricity for irrigation from solar panels (25 to 30 years lifespan)
+- Under Component B: farmer can sell excess electricity to DISCOM and earn additional income
+- No dependency on power grid for irrigation
+- Reduce carbon emissions
+
+FINANCIAL SAVING EXAMPLE:
+Before solar pump: Diesel expense = Rs. 50,000 to Rs. 80,000 per year for a 5 HP pump running 100 days
+After solar pump: Zero fuel cost. Loan EMI of Rs. 500 to Rs. 1000 per month if bank loan taken.
+Break-even in 2 to 3 years. Saving of Rs. 40,000 to Rs. 70,000 per year thereafter for 25+ years.
+
+---
+
+ELIGIBILITY:
+
+For Component B (Individual Solar Pump):
+- Individual farmers who own or cultivate land with irrigation requirement
+- Farmer must have a water source (bore well, open well, canal, pond, river) to pump from — solar pump only runs the motor, it does not create water
+- Farmer must NOT have an agricultural electric connection for the same land (in most states)
+- Tenant farmers can apply with landlord consent letter (varies by state)
+- No minimum land area specified, but pump capacity is matched to land size
+
+Priority for:
+- Farmers in areas without grid electricity
+- Small and marginal farmers
+- SC/ST farmers
+- Women farmers
+
+For Component C (Grid-connected):
+- Farmer must have an existing agricultural electricity connection
+- Farmer must have land suitable for installing solar panels
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. Land ownership document (Khatian / 7/12 / ROR / Patta)
+3. Bore well / open well registration certificate or borewell driller's certificate
+4. Bank passbook (for loan sanction and subsidy credit)
+5. PAN Card
+6. Two passport size photographs
+7. Mobile number
+8. For Component B: Diesel pump details (capacity in HP) if replacing existing pump
+9. Electricity bill (only for Component C, to show existing connection)
+10. Landlord consent letter (if tenant farmer)
+
+---
+
+HOW TO APPLY — COMPONENT B (Individual Solar Pump):
+
+Step 1: Apply on State KUSUM Portal
+Each state has its own implementation portal. In Karnataka: KREDL (Karnataka Renewable Energy Development Limited) portal at kredlinfo.in. Register with Aadhaar and mobile number.
+
+Step 2: Fill Application
+Enter: land details, existing water source details, pump capacity required (2 HP, 3 HP, 5 HP, 7.5 HP), crop and land area.
+
+Step 3: Verification
+State agency (KREDL or equivalent) verifies application and field. Officer checks: Is there a water source? What is the pump capacity needed? Is the location feasible for solar installation?
+
+Step 4: Sanction Letter
+Farmer receives sanction letter with approved pump capacity and subsidy amount.
+
+Step 5: Bank Loan (if needed)
+Take bank loan for the 30% bank-share component. NABARD-empanelled banks offer this loan at low interest.
+
+Step 6: Pay Farmer's Share (10%)
+Pay 10% of the benchmark cost to the implementing agency or approved vendor.
+
+Step 7: Vendor Installs System
+Approved vendor installs solar panels, motor pump, control unit. This typically takes 2 to 4 weeks.
+
+Step 8: Commissioning and Inspection
+Government officer inspects the installed system. Subsidy is released to vendor after successful commissioning.
+
+Step 9: Training
+Farmer trained on how to operate, clean panels, and basic maintenance.
+
+---
+
+SOLAR PUMP CAPACITY GUIDE:
+- 2 HP pump: suitable for 1 to 2 acres, shallow water source (less than 25 feet depth)
+- 3 HP pump: suitable for 2 to 4 acres, medium depth (25 to 50 feet)
+- 5 HP pump: suitable for 4 to 6 acres, medium to deep bore well (50 to 150 feet)
+- 7.5 HP pump: suitable for 6 to 10 acres, deep bore wells (150 to 300 feet)
+
+---
+
+IMPORTANT NOTES:
+- Annual target is limited — apply early in the financial year (April to June)
+- Do not buy solar pump on your own and then ask for subsidy — system must be from empanelled vendor
+- Solar panels come with 25-year performance warranty; motor pump warranty is 5 years
+- Vandalism and theft insurance is included
+- In case of cloudy weather or rain: most systems have a battery or grid backup option
+
+---
+
+DIESEL PUMP SCRAPPING INCENTIVE:
+Some states offer additional incentive if you scrap your old diesel pump and show the scrapping certificate. Check with your state KUSUM office.
+
+---
+
+RELATED SCHEMES:
+- PMKSY for drip/sprinkler irrigation infrastructure
+- PM-KISAN for Rs. 6000 income support
+- AIF (Agriculture Infrastructure Fund) for cold storage and warehouse loans

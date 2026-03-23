@@ -1,0 +1,131 @@
+SCHEME NAME: SMAM (Sub-Mission on Agricultural Mechanisation)
+TYPE: Farm Equipment / Machinery Subsidy
+GOVERNMENT: Central Government + State Government
+MINISTRY: Ministry of Agriculture and Farmers Welfare
+WEBSITE: https://agrimachinery.nic.in
+HELPLINE: Contact district agriculture office
+
+---
+
+OVERVIEW:
+SMAM provides subsidy to farmers for purchasing tractors, power tillers, harvesting machines, seed drills, rotavators, sprayers, and other farm equipment. It also supports setting up Custom Hiring Centres (CHC) — shops where farmers can rent equipment by the hour or day. The scheme reduces drudgery, saves labour cost, and improves timeliness of farm operations.
+
+---
+
+BENEFIT:
+
+INDIVIDUAL FARMER EQUIPMENT SUBSIDY:
+Subsidy ranges from 25% to 50% of the cost of equipment depending on:
+- Type of equipment
+- Category of farmer (SC/ST get higher subsidy)
+- State
+
+Common equipment and approximate subsidy:
+Tractor (below 40 HP): 25% subsidy for general, 35% for SC/ST — up to Rs. 45,000 maximum
+Power Tiller (8 to 12 HP): 40% for general, 50% for SC/ST — up to Rs. 45,000 maximum
+Self-Propelled Reaper (crop harvester): 40% for general, 50% for SC/ST — up to Rs. 40,000
+Rotavator: 40% for general, 50% for SC/ST — up to Rs. 30,000
+Seed Drill / Zero Till Drill: 50% for general — up to Rs. 15,000
+Sprayer (manually operated or power operated): 25% to 50% — varies
+
+CUSTOM HIRING CENTRE (CHC) SUBSIDY:
+- A group of farmers or entrepreneur can set up a CHC — a centre that rents out farm equipment
+- Subsidy: 40% of project cost up to Rs. 10 lakh subsidy per CHC
+- The CHC owner rents out tractors, harvesters, tillers, etc. to nearby farmers at affordable rates
+- This benefits farmers who cannot afford to buy their own equipment
+
+---
+
+ELIGIBILITY:
+
+For Individual Equipment Subsidy:
+- All categories of farmers — small, marginal, large
+- SC/ST farmers get higher subsidy percentage
+- Women farmers get priority
+- Farmer must not have received subsidy for the same equipment in the last 5 to 7 years
+
+Priority order (in most states):
+1. SC/ST farmers
+2. Small and marginal farmers (less than 2 hectares)
+3. Women farmers
+4. General category farmers
+
+For CHC (Custom Hiring Centre):
+- Farmer groups, FPOs (Farmer Producer Organisations), cooperatives, entrepreneurs
+- Individual farmers with entrepreneurial interest
+- Must have suitable land/space for the centre
+- Ability to manage a small business
+
+NOT ELIGIBLE:
+- Government employees
+- Farmers who already have the same equipment with subsidy within last 5 years
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. Land ownership document (Khatian / 7/12 / ROR / Patta)
+3. Bank passbook (subsidy credited here)
+4. PAN Card (for purchases above Rs. 50,000)
+5. Two passport size photographs
+6. Caste certificate (for SC/ST farmers)
+7. Quotation from authorised dealer of the equipment
+8. Registration certificate of existing tractor (if applying for implements like rotavator that require tractor)
+
+---
+
+HOW TO APPLY:
+
+Step 1: Apply Online on DBT Agriculture Portal
+Go to https://agrimachinery.nic.in and register with Aadhaar and mobile number. Fill in your state, district, crop details, and the equipment you want to purchase.
+
+Step 2: Lottery / Selection
+Since demand is high and budget is limited, most states do a lottery draw from all registered eligible applicants. You will be notified by SMS if selected.
+
+Step 3: Selection Letter
+If selected, you receive a selection letter with a deadline (usually 30 to 60 days) to purchase the equipment.
+
+Step 4: Purchase from Authorised Dealer
+Buy the equipment from an authorised dealer empanelled on the portal. Carry your selection letter. The dealer verifies your selection on the portal.
+
+Step 5: Payment
+Pay your share (cost minus subsidy) to the dealer. Dealer registers the sale on the portal.
+
+Step 6: Inspection
+Agriculture department officer may inspect the equipment after purchase.
+
+Step 7: Subsidy Release
+Subsidy amount is credited directly to farmer's bank account within 30 to 60 days of purchase verification.
+
+---
+
+CUSTOM HIRING CENTRE — HOW TO APPLY:
+Step 1: Apply at district agriculture office with a project report
+Step 2: District committee approves and sanctions subsidy
+Step 3: Applicant purchases equipment from empanelled dealers
+Step 4: Subsidy released after equipment installation and inspection
+Step 5: CHC registered on agrimachinery.nic.in portal for farmers to find it
+
+---
+
+KRISHI YANTRA DHARE (Karnataka State Scheme):
+In Karnataka, a similar scheme called "Krishi Yantra Dhare" operates under the state agriculture department. Under this scheme, farmers can:
+- Rent tractors, tillers, harvesters by the hour from CHCs
+- Apply at local Raitha Samparka Kendras
+- Rates: Tractor ploughing Rs. 600 to Rs. 800 per hour, Harvesting Rs. 1000 to Rs. 1500 per acre
+
+---
+
+IMPORTANT NOTES:
+- Registration does not guarantee equipment — selection is by lottery where demand exceeds budget
+- Keep checking your registered mobile number for SMS notifications about selection
+- Do not purchase equipment before receiving selection letter — pre-purchased equipment is not eligible
+- Subsidy is given once per equipment type per 5 to 7 years
+- Equipment must be from empanelled manufacturer/dealer listed on agrimachinery.nic.in
+
+---
+
+RELATED SCHEMES:
+- KCC (Kisan Credit Card) for loan to pay your share of equipment cost
+- PM-KISAN for income support to repay your loan EMIs
+- PMKSY for irrigation equipment (drip and sprinkler systems)

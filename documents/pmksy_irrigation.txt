@@ -1,0 +1,173 @@
+SCHEME NAME: PMKSY (Pradhan Mantri Krishi Sinchayee Yojana)
+TYPE: Irrigation Subsidy / Water Infrastructure
+GOVERNMENT: Central Government + State Government (joint funding)
+MINISTRY: Ministry of Jal Shakti and Ministry of Agriculture and Farmers Welfare
+WEBSITE: https://pmksy.gov.in
+HELPLINE: Contact district agriculture office or horticulture office
+
+---
+
+OVERVIEW:
+PMKSY is the flagship irrigation scheme of India with the motto "Har Khet Ko Pani, More Crop Per Drop" (Water to every field, More crop per drop). It covers multiple types of irrigation infrastructure including drip irrigation, sprinkler irrigation, farm ponds, and water conservation structures. Farmers get 55% to 75% subsidy on the cost of micro-irrigation systems. The scheme is implemented jointly by central and state governments.
+
+---
+
+COMPONENTS AND BENEFITS:
+
+COMPONENT 1: Per Drop More Crop (Micro-Irrigation Subsidy)
+This is the most popular component — subsidy on drip and sprinkler irrigation systems.
+
+DRIP IRRIGATION (Trickle Irrigation):
+- Water is delivered directly to plant roots through pipes and drippers
+- Reduces water use by 40 to 50% compared to flood irrigation
+- Subsidy: 55% of cost for general farmers, 75% of cost for SC/ST farmers and small/marginal farmers
+- Example: If a drip system costs Rs. 1 lakh for 1 acre, general farmer pays Rs. 45,000, SC/ST farmer pays Rs. 25,000
+
+SPRINKLER IRRIGATION:
+- Water sprayed over crops like rainfall through rotating sprinkler heads
+- Good for crops like wheat, groundnut, vegetables
+- Subsidy: 55% for general farmers, 75% for SC/ST and small/marginal farmers
+
+COMPONENT 2: Watershed Development
+- Bunding and terracing of farmland to prevent soil erosion
+- Check dams and percolation tanks
+- Subsidy available through district watershed development office
+
+COMPONENT 3: Har Khet Ko Pani (Water to Every Field)
+- Groundwater development (bore wells for areas with sufficient groundwater)
+- Lift irrigation schemes
+- Subsidy available through state implementing agency
+
+COMPONENT 4: AIBP (Accelerated Irrigation Benefits Programme)
+- Completion of large and medium irrigation projects
+- Benefits farmers in command areas of projects
+
+---
+
+ELIGIBILITY:
+
+For Micro-Irrigation (Drip and Sprinkler):
+- All farmers who own or cultivate land — landowners, tenants, leaseholders
+- Both individual farmers and groups of farmers (SHGs, FPOs) can apply
+- Minimum land area: 0.5 acres (some states allow smaller plots)
+- No maximum land limit, but subsidy is limited per hectare per farmer
+- Farmer must not have received the same subsidy in the last 5 years for the same land
+
+Priority given to:
+- Small and marginal farmers (land less than 2 hectares / 5 acres)
+- SC/ST farmers (also get higher subsidy percentage)
+- Women farmers
+- Farmers in water-stressed districts
+
+For Farm Pond / Water Storage:
+- Farmers who own land
+- Land must be suitable for digging a pond (soil type and topography checked)
+- Pond should be used for irrigation and not for fish farming under this scheme
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card
+2. Land ownership document — Khatian / 7/12 extract / ROR / Patta
+3. For tenant farmers: tenancy agreement (minimum 7 years remaining)
+4. Bank passbook (for subsidy credit)
+5. Two passport size photographs
+6. Geo-tagged photograph of the farm/field (some states require this)
+7. Quotation from approved/empanelled drip system vendor (for drip/sprinkler)
+8. Caste certificate (for SC/ST — for higher subsidy)
+9. Land area certificate (if not clear from land records)
+
+---
+
+HOW TO APPLY — DRIP OR SPRINKLER IRRIGATION:
+
+Step 1: Register on State Portal
+Most states have their own PMKSY portal. In Karnataka: register on the Karnataka Horticulture Department portal or PMKSY portal. In Maharashtra: MahaDrip portal. Contact your district horticulture officer for the correct portal.
+
+Step 2: Submit Application
+Fill application with: personal details, land details (survey number, area), type of crop, type of irrigation system required (drip or sprinkler).
+
+Step 3: Field Verification
+A horticulture/agriculture officer visits your field to verify land, crop type, and suitability of irrigation system.
+
+Step 4: Approval and Vendor Selection
+After approval, farmer selects an empanelled vendor (vendor must be on the approved list — check with district office). Get quotation from vendor.
+
+Step 5: Farmer Pays Farmer's Share First
+Farmer pays their portion of the cost to the vendor (45% for general category, 25% for SC/ST).
+
+Step 6: Vendor Installs System
+Vendor installs the drip or sprinkler system. After installation, a government officer inspects the installation.
+
+Step 7: Subsidy Released to Vendor
+After successful inspection, the government releases the subsidy portion directly to the vendor. No cash subsidy comes to the farmer — the farmer pays only their share.
+
+Step 8: Training
+Farmer receives training on how to operate and maintain the irrigation system.
+
+---
+
+HOW TO APPLY — FARM POND (Water Storage Structure):
+
+A farm pond is a small water storage pit dug on the farm to collect rainwater or canal water for use during dry periods.
+
+Step 1: Apply at district agriculture office with land documents
+Step 2: Officer inspects land and approves pond dimensions based on land area
+Step 3: Farmer digs the pond (can hire JCB — cost covered in subsidy)
+Step 4: After digging, officer inspects and takes geo-tagged photos
+Step 5: Subsidy amount credited to farmer's bank account
+
+Farm Pond Subsidy:
+- General: 50% of cost (up to a maximum amount fixed by state)
+- SC/ST and small farmers: 75% of cost
+
+---
+
+BORE WELL UNDER PMKSY:
+PMKSY does support groundwater development (bore wells) but this is implemented through state government agencies. In Karnataka, the Minor Irrigation Department handles bore well subsidies. Check with:
+- District Minor Irrigation Office
+- Zilla Panchayat Agriculture Committee
+- Karnataka Government's Rajiv Gandhi National Drinking Water Mission (for agriculture wells)
+
+Bore well subsidy in Karnataka (approximate):
+- SC/ST farmers: up to Rs. 1.5 lakh subsidy
+- General farmers: up to Rs. 1 lakh subsidy
+Amount depends on depth drilled and state budget allocation.
+
+---
+
+DRIP IRRIGATION — WHAT IS SUBSIDISED:
+The subsidy covers the complete drip system including:
+- Lateral pipes (drip tubes) laid along crop rows
+- Main line and sub-main pipes
+- Filter unit (sand filter, disc filter)
+- Fertigation unit (for mixing fertilizers in water)
+- Drippers / emitters
+- Labour for installation
+NOT covered: civil construction, pump, borewell
+
+---
+
+IMPORTANT NOTES:
+- Apply before the season deadline — allocations are limited each year
+- Do not install the system before getting approval — pre-installed systems are not eligible
+- Choose only empanelled vendors — non-empanelled vendor installations do not qualify
+- The system must remain in place and functional for at least 5 years from installation
+- If you sell the land within 5 years, the subsidy may be recovered
+
+---
+
+CROPS BEST SUITED FOR DRIP IRRIGATION:
+Vegetables: tomato, chilli, brinjal, capsicum, cucumber, beans, cabbage, cauliflower
+Fruits: mango, banana, grapes, pomegranate, sapota, guava, papaya
+Flowers: marigold, rose, gerbera
+Plantation: coconut, areca nut, coffee, tea
+Spices: turmeric, ginger
+Field crops: sugarcane, cotton
+
+---
+
+RELATED SCHEMES:
+- PM-KUSUM for solar pump to power your irrigation system
+- NHM (National Horticulture Mission) for horticulture development subsidy
+- PMFBY for crop insurance to protect your investment

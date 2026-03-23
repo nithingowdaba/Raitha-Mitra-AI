@@ -1,0 +1,131 @@
+SCHEME NAME: Raitha Siri (ರೈತ ಸಿರಿ) — Minor Millet Promotion Scheme
+TYPE: Direct Cash Incentive for Millet Farmers (DBT)
+GOVERNMENT: Karnataka State Government
+DEPARTMENT: Department of Agriculture, Government of Karnataka
+APPLICABLE IN: All districts of Karnataka
+APPLY AT: Raitha Samparka Kendra (RSK) in your hobli
+HELPLINE: 155333
+
+---
+
+OVERVIEW:
+Raitha Siri directly pays Karnataka millet farmers Rs. 10,000 per hectare as cash incentive deposited into their bank account through DBT (Direct Benefit Transfer). This is SEPARATE from PM-KISAN and is specifically to encourage farmers to continue growing millets — nutritious, drought-tolerant crops that are being abandoned for paddy or maize. Karnataka grows the most ragi (finger millet) in India and this scheme protects that.
+
+---
+
+BENEFIT:
+- Rs. 10,000 per hectare paid directly to farmer's bank account
+- Rs. 4,047 per acre approximately
+- No upper limit specified — farmer with 3 hectares of ragi gets Rs. 30,000
+- This is a GRANT — no repayment ever required
+- Paid EVERY SEASON you grow the eligible millet crop
+
+---
+
+CROPS COVERED:
+1. Ragi / Finger Millet (ರಾಗಿ) — MOST IMPORTANT for Hassan district
+2. Foxtail Millet / Navane (ನವಣೆ)
+3. Kodo Millet / Haraka (ಹಾರಕ)
+4. Proso Millet / Baragu (ಬರಗು)
+5. Browntop Millet / Korale (ಕೊರಲೆ)
+6. Little Millet / Same (ಸಾಮೆ)
+7. Barnyard Millet / Oodalu (ಊದಲು)
+
+NOTE: Ragi is by far the most grown of these crops in Hassan. If you grow ragi, you qualify.
+Additional crops (check current year): Some years Karnataka also extends Raitha Siri to arecanut and coconut farmers — verify at your local RSK for current season rules.
+
+---
+
+ELIGIBILITY:
+- Must be a Karnataka farmer with land in Karnataka
+- Must have actually SOWN the eligible millet crop in the current season
+- Land must be in your name — RTC/Pahani must show you as cultivator
+- No minimum land area restriction
+- No maximum income restriction
+- Both landowner and registered tenant farmers eligible
+- Farmer must be registered in the agriculture department's farmer database (Bhoomi/agriculture portal)
+
+---
+
+REQUIRED DOCUMENTS:
+1. Aadhaar Card (mandatory — DBT linked to Aadhaar)
+2. RTC / Pahani showing you as cultivator and crop as ragi/millet
+3. Bank passbook (Aadhaar-linked account — same account as PM-KISAN if possible)
+4. Mobile number (linked to Aadhaar for OTP)
+5. Self-declaration of sowing (a simple form saying "I have sown X area of ragi in survey number Y")
+6. Sowing certificate (Agriculture Assistant at RSK issues this after field verification)
+
+---
+
+HOW TO APPLY — STEP BY STEP:
+
+Step 1: SOW YOUR RAGI CROP FIRST
+The scheme is for farmers who actually grow the crop — apply AFTER sowing.
+
+Step 2: Visit Raitha Samparka Kendra (RSK) in your hobli
+Visit within 30 days of sowing. Carry all documents.
+
+Step 3: Agriculture Assistant (AA) fills your details
+AA enters: your Aadhaar, land details (survey number, area under ragi), bank account number, mobile number.
+
+Step 4: Field Verification
+AA visits your field (or sends verification from satellite/photograph) to confirm ragi is sown.
+
+Step 5: Data uploaded to State Agriculture Portal
+Your registration data is uploaded to the central system.
+
+Step 6: Approval and DBT transfer
+State agriculture department verifies data and transfers Rs. 10,000 per hectare to your Aadhaar-linked bank account.
+Typical timeline: 60 to 90 days after verification
+
+---
+
+WHEN TO APPLY:
+Ragi (Kharif season in Hassan): Sowing typically June-July. Apply at RSK in July-August.
+Do NOT wait until harvest — apply in the sowing season itself.
+
+---
+
+GETTING YOUR MONEY:
+Check if money arrived: Visit your bank or check passbook. Money appears as "DBT Agriculture" or "Raitha Siri" in the bank statement.
+If not received within 90 days: Visit RSK with your application receipt. AA can check status in the system. Common issues:
+- Aadhaar not linked to bank account → visit bank to link
+- Land records mismatch (name spelling different) → visit Nadakacheri for correction
+- Crop verification pending → follow up with AA
+
+---
+
+COMBINE WITH THESE FOR RAGI FARMERS IN HASSAN:
+1. Raitha Siri: Rs. 10,000/hectare cash incentive ← apply this
+2. PM-KISAN: Rs. 6,000/year income support ← separate, apply at pmkisan.gov.in
+3. PMFBY crop insurance: crop insurance for ragi at 2% premium ← apply at bank before kharif deadline
+4. NFSM Nutri-Cereals: subsidised certified ragi seeds (GPU-66, ML-365 varieties) ← get from RSK
+5. Krishi Bhagya: farm pond for protective irrigation of ragi in October ← massive yield boost
+6. Bhoochetana: free soil testing + subsidised zinc/boron for ragi yield improvement
+
+A ragi farmer in Hassan who combines ALL these can go from Rs. 10,000 income to Rs. 40,000+ income per acre per season.
+
+---
+
+RAGI IN HASSAN DISTRICT:
+Ragi (finger millet) is the most important food and income crop in Hassan's maidan belt.
+Taluks: Holenarasipur, Arakalagudu, Channarayapatna, Arkalgud, parts of Hassan taluk
+Area under ragi in Hassan: approximately 40,000 to 50,000 hectares
+Popular improved varieties: GPU-66 (high yielding, disease resistant), ML-365, Indira Ragi-1
+Market: Hassan APMC, Holenarasipur APMC
+
+---
+
+IMPORTANT NOTES:
+- Apply in the same season you sow — do not miss the window
+- If you have more than 1 hectare, mention all of it — you get Rs. 10,000 per hectare
+- Tenant farmers: you must show the lease agreement to register
+- Crop must actually be in the field when AA comes for inspection — do not give false area
+- There is NO application fee — it is free
+
+RELATED SCHEMES:
+- PM-KISAN for Rs. 6,000 per year (all farmers, not just millet)
+- PMFBY for crop insurance on ragi
+- Bhoochetana for soil health and yield improvement
+- NFSM Nutri-Cereals for certified seed subsidy
+- Krishi Bhagya for farm pond (protective irrigation for ragi)
